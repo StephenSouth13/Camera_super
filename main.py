@@ -1,55 +1,81 @@
-import face_recognition
 import cv2
 import numpy as np
 import pickle
+from datetime import datetime
+import mediapipe as mp
 
-# 1. Nạp dữ liệu đã mã hóa
-with open("encodings.pickle", "rb") as f:
-    data = pickle.load(f)
+# =========================
+# Mediapipe init
+# =========================
+mp_face = mp.solutions.face_detection
+detector = mp_face.FaceDetection(
+    model_selection=1,
+    min_detection_confidence=0.5
+)
 
-# 2. Link RTSP (Thay đúng IP của bạn)
-# Lưu ý: admin/admin123 là acc mặc định khi bật stream trên HASS
-# Thay link RTSP vào đây
-video_capture = cv2.VideoCapture("rtsp://admin:admin123@192.168.110.135:554/live")
+# =========================
+# LOAD DATA
+# =========================
+try:
+    with open("encodings.pickle", "rb") as f:
+        data = pickle.load(f)
+    print("✅ Đã nạp dữ liệu nhận diện.")
+except:
+    print("❌ LỖI: Hãy chạy python encode_faces.py trước!")
+    exit()
 
-print("Hệ thống Camera Super đang quét... Nhấn 'q' để thoát.")
+# =========================
+# CAMERA
+# =========================
+rtsp_url = "rtsp://admin:admin123@192.168.110.135:554/live"
+cap = cv2.VideoCapture(rtsp_url)
+
+marked = set()
+
+print("🚀 Hệ thống Camera Super đang hoạt động... (ESC để thoát)")
 
 while True:
-    ret, frame = video_capture.read()
+    ret, frame = cap.read()
     if not ret:
-        print("Đang chờ tín hiệu từ Camera...")
+        print("⏳ Đang chờ camera...")
         continue
-    
-    # Tăng tốc xử lý bằng cách giảm kích thước ảnh
-    small_frame = cv2.resize(frame, (0, 0), fx=0.25, fy=0.25)
-    rgb_small_frame = cv2.cvtColor(small_frame, cv2.COLOR_BGR2RGB)
 
-    # Tìm vị trí và mã hóa khuôn mặt trong frame hiện tại
-    face_locations = face_recognition.face_locations(rgb_small_frame)
-    face_encodings = face_recognition.face_encodings(rgb_small_frame, face_locations)
+    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+    results = detector.process(rgb)
 
-    for (top, right, bottom, left), face_encoding in zip(face_locations, face_encodings):
-        # So sánh với dữ liệu mẫu
-        matches = face_recognition.compare_faces(data["encodings"], face_encoding, tolerance=0.45)
-        name = "Unknown"
+    if results.detections:
+        for det in results.detections:
+            bbox = det.location_data.relative_bounding_box
+            h, w, _ = frame.shape
+            x, y, ww, hh = int(bbox.xmin * w), int(bbox.ymin * h), int(bbox.width * w), int(bbox.height * h)
 
-        if True in matches:
-            first_match_index = matches.index(True)
-            name = data["names"][first_match_index]
-            
-            # Vẽ khung và tên lên màn hình (nhân 4 để về kích thước cũ)
-            cv2.rectangle(frame, (left*4, top*4), (right*4, bottom*4), (0, 255, 0), 2)
-            cv2.putText(frame, f"{name} - OK", (left*4, top*4 - 10), 
-                        cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
-            
-            print(f">>> NHẬN DIỆN: {name}")
+            if ww <= 0 or hh <= 0:
+                continue
 
-    # Hiển thị kết quả
-    cv2.imshow('He thong Cham cong AI', frame)
-    
-    if cv2.waitKey(1) & 0xFF == ord('q'):
+            face_crop = cv2.resize(frame[max(0,y):y+hh, max(0,x):x+ww], (128, 128)).flatten() / 255.0
+
+            distances = np.linalg.norm(np.array(data["encodings"]) - face_crop, axis=1)
+            min_dist = np.min(distances)
+
+            name = data["names"][np.argmin(distances)] if min_dist < 18 else "Unknown"
+
+            color = (0, 255, 0) if name != "Unknown" else (0, 0, 255)
+
+            cv2.rectangle(frame, (x, y), (x+ww, y+hh), color, 2)
+            cv2.putText(frame, f"{name} ({int(min_dist)})", (x, y-10),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.7, color, 2)
+
+            if name != "Unknown" and name not in marked:
+                time_now = datetime.now().strftime("%H:%M:%S")
+                with open("attendance.txt", "a", encoding="utf-8") as f:
+                    f.write(f"{name} - {time_now}\n")
+                print(f"✅ {name} check-in lúc {time_now}")
+                marked.add(name)
+
+    cv2.imshow("Cham cong AI - Camera Super", frame)
+
+    if cv2.waitKey(1) & 0xFF == 27:
         break
 
-# Giải phóng bộ nhớ
-video_capture.release()
+cap.release()
 cv2.destroyAllWindows()
