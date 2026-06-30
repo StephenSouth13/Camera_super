@@ -1,12 +1,11 @@
+# Save file này tên là: encode_faces.py
 import cv2
 import numpy as np
 import pickle
 import os
 
-# Cấu hình
 DATASET_PATH = "dataset"
 IMG_SIZE = (128, 128)
-
 encodings = []
 names = []
 
@@ -26,13 +25,11 @@ for person_name in os.listdir(DATASET_PATH):
         img = cv2.imread(img_path)
         if img is None: continue
 
-        # Tiền xử lý ảnh: Resize và chuẩn hóa
         img = cv2.resize(img, IMG_SIZE)
         encoding = img.flatten() / 255.0
-
         encodings.append(encoding)
         names.append(person_name)
-        print(f"✅ Đã học mặt: {person_name} ({img_name})")
+        print(f"✅ Đã học mặt: {person_name}")
 
 if len(encodings) > 0:
     data = {"encodings": encodings, "names": names}
@@ -40,4 +37,4 @@ if len(encodings) > 0:
         pickle.dump(data, f)
     print("\n💾 Đã lưu file encodings.pickle thành công!")
 else:
-    print("❌ Không tìm thấy ảnh nào để mã hóa!")
+    print("❌ Không tìm thấy ảnh!")

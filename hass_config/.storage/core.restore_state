@@ -4,112 +4,112 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-04-06T16:40:19.668202+00:00","last_reported":"2026-04-06T16:40:19.668202+00:00","last_updated":"2026-04-06T16:40:19.668202+00:00","context":{"id":"01KNHTN7YMYQYEFB2324FW2GAC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-04-23T11:05:47.330360+00:00","last_reported":"2026-04-23T11:05:47.330360+00:00","last_updated":"2026-04-23T11:05:47.330360+00:00","context":{"id":"01KPX08X229KT648TMHKCE1DS3","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-04-06T16:40:19.759107+00:00","last_reported":"2026-04-06T16:40:19.759107+00:00","last_updated":"2026-04-06T16:40:19.759107+00:00","context":{"id":"01KNHTN81F1J9BHW6FP387R3RJ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-04-23T11:05:47.360386+00:00","last_reported":"2026-04-23T11:05:47.360386+00:00","last_updated":"2026-04-23T11:05:47.360386+00:00","context":{"id":"01KPX08X305B0D8SH190JE26ZK","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"person.long","state":"unknown","attributes":{"editable":true,"id":"long","device_trackers":[],"user_id":"02b43a17e85e4f59a118a784149a95d9","friendly_name":"Long "},"last_changed":"2026-04-06T16:40:20.196792+00:00","last_reported":"2026-04-06T16:40:20.196792+00:00","last_updated":"2026-04-06T16:40:20.196792+00:00","context":{"id":"01KNHTN8F4WK7BK12NJNMN695Q","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.long","state":"unknown","attributes":{"editable":true,"id":"long","device_trackers":[],"source":"person.long","user_id":"02b43a17e85e4f59a118a784149a95d9","friendly_name":"Long "},"last_changed":"2026-04-23T11:05:47.839814+00:00","last_reported":"2026-04-23T11:05:47.839814+00:00","last_updated":"2026-04-23T11:05:47.839814+00:00","context":{"id":"01KPX08XHZ3ZDVDT3T5PSS21XT","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-04-06T16:40:21.778249+00:00","last_reported":"2026-04-06T16:40:21.778249+00:00","last_updated":"2026-04-06T16:40:21.778249+00:00","context":{"id":"01KNHTNA0JMW5S1WN90GVT8TSC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-04-23T11:05:50.122991+00:00","last_reported":"2026-04-23T11:05:50.122991+00:00","last_updated":"2026-04-23T11:05:50.122991+00:00","context":{"id":"01KPX08ZSA8XAK170JG86J3TT3","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_status","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Status"},"last_changed":"2026-04-06T16:49:35.844349+00:00","last_reported":"2026-04-06T16:49:35.845526+00:00","last_updated":"2026-04-06T16:49:35.844349+00:00","context":{"id":"01KNHV6734P6M0YJGGNZ1A1RBR","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_status","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Status"},"last_changed":"2026-04-23T11:05:52.221072+00:00","last_reported":"2026-04-23T11:05:52.221072+00:00","last_updated":"2026-04-23T11:05:52.221072+00:00","context":{"id":"01KPX091TXCS7DDD16FK7PXWS4","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_storage_free_space","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Storage Free Space"},"last_changed":"2026-04-06T16:49:35.846597+00:00","last_reported":"2026-04-06T16:49:35.846727+00:00","last_updated":"2026-04-06T16:49:35.846597+00:00","context":{"id":"01KNHV6736DARS60JHFW1ESE35","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_storage_free_space","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Storage Free Space"},"last_changed":"2026-04-23T11:05:52.221516+00:00","last_reported":"2026-04-23T11:05:52.221516+00:00","last_updated":"2026-04-23T11:05:52.221516+00:00","context":{"id":"01KPX091TXV2DMZW31TFC2YRWA","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_storage_used_space","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Storage Used Space"},"last_changed":"2026-04-06T16:49:35.848265+00:00","last_reported":"2026-04-06T16:49:35.848397+00:00","last_updated":"2026-04-06T16:49:35.848265+00:00","context":{"id":"01KNHV67382HV2HB2QHDMNBR5C","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.chuangmi_029a02_67d5_storage_used_space","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Memory Card Management Storage Used Space"},"last_changed":"2026-04-23T11:05:52.221840+00:00","last_reported":"2026-04-23T11:05:52.221840+00:00","last_updated":"2026-04-23T11:05:52.221840+00:00","context":{"id":"01KPX091TX3VM5YYF3NH2N90KM","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_switch_status","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Switch Status"},"last_changed":"2026-04-06T16:49:35.851575+00:00","last_reported":"2026-04-06T16:49:35.851744+00:00","last_updated":"2026-04-06T16:49:35.851575+00:00","context":{"id":"01KNHV673BYX4B79YN99D61Q61","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_switch_status","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Switch Status"},"last_changed":"2026-04-23T11:05:52.224152+00:00","last_reported":"2026-04-23T11:05:52.224152+00:00","last_updated":"2026-04-23T11:05:52.224152+00:00","context":{"id":"01KPX091V0XGDVJG1BRXYESH45","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_wide_dynamic_range_mode","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Wide Dynamic Range Mode"},"last_changed":"2026-04-06T16:49:35.852378+00:00","last_reported":"2026-04-06T16:49:35.852701+00:00","last_updated":"2026-04-06T16:49:35.852378+00:00","context":{"id":"01KNHV673C092J50EHESM7TENP","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_wide_dynamic_range_mode","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Wide Dynamic Range Mode"},"last_changed":"2026-04-23T11:05:52.224441+00:00","last_reported":"2026-04-23T11:05:52.224441+00:00","last_updated":"2026-04-23T11:05:52.224441+00:00","context":{"id":"01KPX091V0TJ0A0N8MTD3QSAF3","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_glimmer_full_color","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Glimmer Full Color"},"last_changed":"2026-04-06T16:49:35.853433+00:00","last_reported":"2026-04-06T16:49:35.853528+00:00","last_updated":"2026-04-06T16:49:35.853433+00:00","context":{"id":"01KNHV673DE1DHD49QW4FR2V5S","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_glimmer_full_color","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Glimmer Full Color"},"last_changed":"2026-04-23T11:05:52.224781+00:00","last_reported":"2026-04-23T11:05:52.224781+00:00","last_updated":"2026-04-23T11:05:52.224781+00:00","context":{"id":"01KPX091V09XMX7J14XMX4G3TC","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_motion_tracking","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Motion Tracking"},"last_changed":"2026-04-06T16:49:35.854062+00:00","last_reported":"2026-04-06T16:49:35.854177+00:00","last_updated":"2026-04-06T16:49:35.854062+00:00","context":{"id":"01KNHV673EX4582FQDRKQ9V7XR","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_motion_tracking","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Motion Tracking"},"last_changed":"2026-04-23T11:05:52.225033+00:00","last_reported":"2026-04-23T11:05:52.225033+00:00","last_updated":"2026-04-23T11:05:52.225033+00:00","context":{"id":"01KPX091V1BP3K0JPBXECBFBAE","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_time_watermark","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Time Watermark"},"last_changed":"2026-04-06T16:49:35.854957+00:00","last_reported":"2026-04-06T16:49:35.855426+00:00","last_updated":"2026-04-06T16:49:35.854957+00:00","context":{"id":"01KNHV673E5Q6KEHG8KMSX8V0E","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_time_watermark","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Camera Control Time Watermark"},"last_changed":"2026-04-23T11:05:52.225360+00:00","last_reported":"2026-04-23T11:05:52.225360+00:00","last_updated":"2026-04-23T11:05:52.225360+00:00","context":{"id":"01KPX091V15MWJWPCRBMXWGF1M","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_switch_status_2","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Indicator Light Switch Status"},"last_changed":"2026-04-06T16:49:35.856382+00:00","last_reported":"2026-04-06T16:49:35.856619+00:00","last_updated":"2026-04-06T16:49:35.856382+00:00","context":{"id":"01KNHV673GF86RA8XZC29XM8GQ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_switch_status_2","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Indicator Light Switch Status"},"last_changed":"2026-04-23T11:05:52.225594+00:00","last_reported":"2026-04-23T11:05:52.225594+00:00","last_updated":"2026-04-23T11:05:52.225594+00:00","context":{"id":"01KPX091V1QR7JM6Q8VD38TY08","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"switch.chuangmi_029a02_67d5_motion_detection","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Motion Detection"},"last_changed":"2026-04-06T16:49:35.857273+00:00","last_reported":"2026-04-06T16:49:35.857396+00:00","last_updated":"2026-04-06T16:49:35.857273+00:00","context":{"id":"01KNHV673HDGF8FRAHA2ENB3JK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"switch.chuangmi_029a02_67d5_motion_detection","state":"unavailable","attributes":{"friendly_name":"Long_Hate_Dev Motion Detection"},"last_changed":"2026-04-23T11:05:52.225886+00:00","last_reported":"2026-04-23T11:05:52.225886+00:00","last_updated":"2026-04-23T11:05:52.225886+00:00","context":{"id":"01KPX091V1Z69EXHF5JDMDGD6W","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"number.chuangmi_029a02_67d5_image_rollover","state":"unavailable","attributes":{"min":0,"max":180,"step":180,"mode":"auto","unit_of_measurement":"arcdegrees","friendly_name":"Long_Hate_Dev Camera Control Image Rollover"},"last_changed":"2026-04-06T16:49:35.859667+00:00","last_reported":"2026-04-06T16:49:35.859923+00:00","last_updated":"2026-04-06T16:49:35.859667+00:00","context":{"id":"01KNHV673K6KVQY9V8JFX94ESA","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"number.chuangmi_029a02_67d5_image_rollover","state":"unavailable","attributes":{"min":0,"max":180,"step":180,"mode":"auto","unit_of_measurement":"arcdegrees","friendly_name":"Long_Hate_Dev Camera Control Image Rollover"},"last_changed":"2026-04-23T11:05:52.227356+00:00","last_reported":"2026-04-23T11:05:52.227356+00:00","last_updated":"2026-04-23T11:05:52.227356+00:00","context":{"id":"01KPX091V3SMVZFSA895Q9ZHVZ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"number.chuangmi_029a02_67d5_alarm_interval","state":"unavailable","attributes":{"min":0,"max":30,"step":1,"mode":"auto","unit_of_measurement":"minutes","friendly_name":"Long_Hate_Dev Motion Detection Alarm Interval"},"last_changed":"2026-04-06T16:49:35.860738+00:00","last_reported":"2026-04-06T16:49:35.860918+00:00","last_updated":"2026-04-06T16:49:35.860738+00:00","context":{"id":"01KNHV673MYJ6J5ZY9VE68WVNC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"number.chuangmi_029a02_67d5_alarm_interval","state":"unavailable","attributes":{"min":0,"max":30,"step":1,"mode":"auto","unit_of_measurement":"minutes","friendly_name":"Long_Hate_Dev Motion Detection Alarm Interval"},"last_changed":"2026-04-23T11:05:52.227885+00:00","last_reported":"2026-04-23T11:05:52.227885+00:00","last_updated":"2026-04-23T11:05:52.227885+00:00","context":{"id":"01KPX091V38KCTN426M4Q0GJCX","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"select.chuangmi_029a02_67d5_night_shot","state":"unknown","attributes":{"options":["On","Off","Auto"],"friendly_name":"Long_Hate_Dev Camera Control Night Shot"},"last_changed":"2026-04-06T16:49:35.862143+00:00","last_reported":"2026-04-06T16:49:35.862255+00:00","last_updated":"2026-04-06T16:49:35.862143+00:00","context":{"id":"01KNHV673P8FC8MVVTAN72TN16","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"select.chuangmi_029a02_67d5_night_shot","state":"unknown","attributes":{"options":["On","Off","Auto"],"friendly_name":"Long_Hate_Dev Camera Control Night Shot"},"last_changed":"2026-04-23T11:05:52.229337+00:00","last_reported":"2026-04-23T11:05:52.229337+00:00","last_updated":"2026-04-23T11:05:52.229337+00:00","context":{"id":"01KPX091V5PM05R8M89NPSKEGX","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"select.chuangmi_029a02_67d5_recording_mode","state":"unknown","attributes":{"options":["All Record","Motion Record","No Record"],"friendly_name":"Long_Hate_Dev Camera Control Recording Mode"},"last_changed":"2026-04-06T16:49:35.862699+00:00","last_reported":"2026-04-06T16:49:35.862786+00:00","last_updated":"2026-04-06T16:49:35.862699+00:00","context":{"id":"01KNHV673P19A5VAZQ6WH8E6Y4","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"select.chuangmi_029a02_67d5_recording_mode","state":"unknown","attributes":{"options":["All Record","Motion Record","No Record"],"friendly_name":"Long_Hate_Dev Camera Control Recording Mode"},"last_changed":"2026-04-23T11:05:52.229759+00:00","last_reported":"2026-04-23T11:05:52.229759+00:00","last_updated":"2026-04-23T11:05:52.229759+00:00","context":{"id":"01KPX091V5WJ4VJ9WEEV2DT879","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"select.chuangmi_029a02_67d5_detection_sensitivity","state":"unknown","attributes":{"options":["Low","High"],"friendly_name":"Long_Hate_Dev Motion Detection Detection Sensitivity"},"last_changed":"2026-04-06T16:49:35.863215+00:00","last_reported":"2026-04-06T16:49:35.863343+00:00","last_updated":"2026-04-06T16:49:35.863215+00:00","context":{"id":"01KNHV673QKE0A1A63GZXNR8YX","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"select.chuangmi_029a02_67d5_detection_sensitivity","state":"unknown","attributes":{"options":["Low","High"],"friendly_name":"Long_Hate_Dev Motion Detection Detection Sensitivity"},"last_changed":"2026-04-23T11:05:52.230368+00:00","last_reported":"2026-04-23T11:05:52.230368+00:00","last_updated":"2026-04-23T11:05:52.230368+00:00","context":{"id":"01KPX091V6S0CDC737VAA0WHB2","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"button.chuangmi_029a02_67d5_info","state":"unknown","attributes":{"button.info":"Long_Hate_Dev","model":"chuangmi.camera.029a02","did":"","mac":"94:F8:27:BF:67:D5","lan_ip":"192.168.110.135","app_link":"","miot_type":"urn:miot-spec-v2:device:camera:0000A01C:chuangmi-029a02:2","available":false,"home_room":"","icon":"mdi:information-off","updater":"none","converters":["button.info","light.indicator_light.on","camera.camera_control","sensor.memory_card_management.status","sensor.storage_free_space-4-3","sensor.storage_used_space-4-4","switch.camera_control.on","switch.camera_control.wdr_mode","switch.glimmer_full_color-2-6","switch.camera_control.motion_tracking","switch.camera_control.time_watermark","switch.indicator_light.on","switch.motion_detection","number.camera_control.image_rollover","number.motion_detection.alarm_interval","select.camera_control.night_shot","select.camera_control.recording_mode","select.detection_sensitivity-5-3"],"customizes":{"miot_cloud_action":true,"sensor_properties":"memory_card_management.status,storage_free_space,storage_used_space","select_properties":"night_shot,recording_mode,detection_sensitivity","switch_properties":"on,time_watermark,motion_tracking,motion_detection,wdr_mode,glimmer_full_color","number_properties":"image_rollover,alarm_interval"},"miot_error":"No response from the device 192.168.110.135","updated_at":"","info":null,"device_class":"update","friendly_name":"Long_Hate_Dev Thông tin"},"last_changed":"2026-04-06T16:49:35.864444+00:00","last_reported":"2026-04-06T17:09:59.622699+00:00","last_updated":"2026-04-06T17:07:24.886869+00:00","context":{"id":"01KNHW6V2PVXEZQNWCZZ1JXA95","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"button.chuangmi_029a02_67d5_info","state":"unknown","attributes":{"button.info":"Long_Hate_Dev","model":"chuangmi.camera.029a02","did":"","mac":"94:F8:27:BF:67:D5","lan_ip":"192.168.110.135","app_link":"","miot_type":"urn:miot-spec-v2:device:camera:0000A01C:chuangmi-029a02:2","available":true,"home_room":"","icon":"mdi:information","updater":"none","converters":["button.info","light.indicator_light.on","camera.camera_control","sensor.memory_card_management.status","sensor.storage_free_space-4-3","sensor.storage_used_space-4-4","switch.camera_control.on","switch.camera_control.wdr_mode","switch.glimmer_full_color-2-6","switch.camera_control.motion_tracking","switch.camera_control.time_watermark","switch.indicator_light.on","switch.motion_detection","number.camera_control.image_rollover","number.motion_detection.alarm_interval","select.camera_control.night_shot","select.camera_control.recording_mode","select.detection_sensitivity-5-3"],"customizes":{"miot_cloud_action":true,"sensor_properties":"memory_card_management.status,storage_free_space,storage_used_space","select_properties":"night_shot,recording_mode,detection_sensitivity","switch_properties":"on,time_watermark,motion_tracking,motion_detection,wdr_mode,glimmer_full_color","number_properties":"image_rollover,alarm_interval"},"updated_at":"","info":null,"device_class":"update","friendly_name":"Long_Hate_Dev Thông tin"},"last_changed":"2026-04-23T11:05:52.231837+00:00","last_reported":"2026-04-23T11:05:52.232016+00:00","last_updated":"2026-04-23T11:05:52.232016+00:00","context":{"id":"01KPX091V8W37EMCHNANPB31S0","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     },
     {
-      "state": {"entity_id":"light.chuangmi_029a02_67d5_indicator_light","state":"unavailable","attributes":{"supported_color_modes":["onoff"],"friendly_name":"Long_Hate_Dev Indicator Light","supported_features":0},"last_changed":"2026-04-06T16:49:35.866849+00:00","last_reported":"2026-04-06T16:49:35.867044+00:00","last_updated":"2026-04-06T16:49:35.866849+00:00","context":{"id":"01KNHV673TNYH0ZHY1JEP87PN8","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"light.chuangmi_029a02_67d5_indicator_light","state":"unavailable","attributes":{"supported_color_modes":["onoff"],"friendly_name":"Long_Hate_Dev Indicator Light","supported_features":0},"last_changed":"2026-04-23T11:05:52.234367+00:00","last_reported":"2026-04-23T11:05:52.234367+00:00","last_updated":"2026-04-23T11:05:52.234367+00:00","context":{"id":"01KPX091VACZH7JQAF0Q6CKZQ1","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-04-06T17:39:58.416895+00:00"
+      "last_seen": "2026-04-23T11:05:52.450578+00:00"
     }
   ]
 }

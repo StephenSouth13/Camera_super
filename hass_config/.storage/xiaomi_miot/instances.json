@@ -3,7 +3,7 @@
   "minor_version": 1,
   "key": "xiaomi_miot/instances.json",
   "data": {
-    "_updated_time": 1775494163,
+    "_updated_time": 1776504604,
     "lfsmt.plug.ls002": {
       "status": "released",
       "version": 1,
@@ -49078,12 +49078,6 @@
       "type": "urn:miot-spec-v2:device:router:0000A036:xiaomi-ra83:1",
       "ts": 1611211850
     },
-    "xiaomi.wifispeaker.test": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:speaker:0000A015:xiaomi-test:1",
-      "ts": 1767957115
-    },
     "lonsam.curtain.cura01": {
       "status": "debug",
       "version": 1,
@@ -60050,7 +60044,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:water-heater:0000A02A:viomi-demo1:1",
-      "ts": 1774508802
+      "ts": 1776395001
     },
     "sd222.dimmer.468873": {
       "status": "debug",
@@ -106750,12 +106744,6 @@
       "type": "urn:miot-spec-v2:device:remote-control:0000A021:miot-06142:1",
       "ts": 1655175569
     },
-    "xiaomi.fridge.fridge": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:fridge:0000A00F:xiaomi-fridge:1",
-      "ts": 1774449492
-    },
     "huazhu.aircondition.112": {
       "status": "debug",
       "version": 1,
@@ -120938,7 +120926,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:xianzj-dddxxx:1",
-      "ts": 1773727402
+      "ts": 1775617141
     },
     "hqmbd3.watch.m66": {
       "status": "debug",
@@ -144418,12 +144406,6 @@
       "type": "urn:miot-spec-v2:device:door:0000A041:miot-lg111:1:0000D028",
       "ts": 1685006608
     },
-    "xiaomi.light.read13": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:xiaomi-read13:1",
-      "ts": 1770621491
-    },
     "vatti.waterheater.ds9": {
       "status": "released",
       "version": 1,
@@ -147868,12 +147850,6 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:miot-cl814:1",
       "ts": 1683879372
     },
-    "xiaomi.light.xie1": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:xiaomi-xie1:1:0000C802",
-      "ts": 1773828213
-    },
     "bymiot.gateway.mgv1": {
       "status": "debug",
       "version": 1,
@@ -149534,7 +149510,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:xjiang-09test:1:0000C817",
-      "ts": 1684981648
+      "ts": 1776343843
     },
     "sxzn.relay.pn16": {
       "status": "debug",
@@ -151197,12 +151173,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:qfj-shwit:1",
       "ts": 1685969962
-    },
-    "xiaomi.projector.max": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:projector:0000A02C:xiaomi-max:1",
-      "ts": 1765951039
     },
     "tsoft.plug.oltm1": {
       "status": "debug",
@@ -155148,9 +155118,9 @@
     },
     "xiaomi.hood.ymv5": {
       "status": "released",
-      "version": 2,
-      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-ymv5:2",
-      "ts": 1718851663
+      "version": 3,
+      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-ymv5:3",
+      "ts": 1776217568
     },
     "linked.aircondition.ph3": {
       "status": "debug",
@@ -156801,12 +156771,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:door:0000A041:miot-ju789:1:0000D038",
       "ts": 1689644780
-    },
-    "xiaomi.cooker.test2": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:cooker:0000A00B:xiaomi-test2:1",
-      "ts": 1775187383
     },
     "wfxx.switch.pdysb1": {
       "status": "debug",
@@ -165252,9 +165216,9 @@
     },
     "xiaomi.lock.s20pro": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:lock:0000A038:xiaomi-s20pro:1",
-      "ts": 1725869659
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:lock:0000A038:xiaomi-s20pro:2",
+      "ts": 1775791779
     },
     "zhhome.magic_touch.a9": {
       "status": "released",
@@ -168954,9 +168918,9 @@
     },
     "xiaomi.lock.s20": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:lock:0000A038:xiaomi-s20:1",
-      "ts": 1726239380
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:lock:0000A038:xiaomi-s20:2",
+      "ts": 1775791891
     },
     "viomi.fridge.u69": {
       "status": "released",
@@ -180574,12 +180538,6 @@
       "type": "urn:miot-spec-v2:device:heater:0000A01A:miot-dnqzq1:1",
       "ts": 1706753628
     },
-    "xiaomi.diffuser.xwxf03": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:diffuser:0000A01E:xiaomi-xwxf03:1:0000C82B",
-      "ts": 1762224854
-    },
     "hoso.diffuser.001": {
       "status": "debug",
       "version": 1,
@@ -181761,12 +181719,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:ljzp-ljxhg:1:0000D031",
       "ts": 1718717165
-    },
-    "pll.heater.wl02": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:heater:0000A01A:pll-wl02:1:0000D06D",
-      "ts": 1710985867
     },
     "xl2014.airrtc.xla001": {
       "status": "debug",
@@ -184942,12 +184894,6 @@
       "type": "urn:miot-spec-v2:device:temperature-humidity-sensor:0000A00A:hoso-test2:1",
       "ts": 1713856961
     },
-    "xiaomi.hood.jyj22": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-jyj22:1",
-      "ts": 1774511799
-    },
     "yl2007.dimmer.demo11": {
       "status": "debug",
       "version": 1,
@@ -185001,12 +184947,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:smoke-sensor:0000A023:miot-sanyu:1",
       "ts": 1710917907
-    },
-    "xiaomi.hood.23": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-23:1",
-      "ts": 1770372889
     },
     "viomi.aircondition.sd24": {
       "status": "released",
@@ -185625,12 +185565,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:occupancy-sensor:0000A0BF:rade-pcr:1",
       "ts": 1711356298
-    },
-    "xiaomi.kettle.mek03": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:kettle:0000A009:xiaomi-mek03:1",
-      "ts": 1765518935
     },
     "qjiang.ir.hwykq": {
       "status": "debug",
@@ -186417,12 +186351,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:airer:0000A00D:bundle-d02:1:0000D067",
       "ts": 1711939682
-    },
-    "xiaomi.kettle.mek04": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:kettle:0000A009:xiaomi-mek04:1",
-      "ts": 1768985418
     },
     "bundle.airer.d03": {
       "status": "debug",
@@ -189611,10 +189539,10 @@
       "ts": 1717745833
     },
     "xiaomi.pre_cooker.eh2": {
-      "status": "debug",
+      "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:pressure-cooker:0000A04B:xiaomi-eh2:1",
-      "ts": 1775118307
+      "ts": 1775648799
     },
     "cdn.light.test1": {
       "status": "debug",
@@ -192950,7 +192878,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:miot-lx111:1:0000C802",
-      "ts": 1774236683
+      "ts": 1776236085
     },
     "gaosd.sensor_occupy.grd": {
       "status": "released",
@@ -195154,12 +195082,6 @@
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:xiaomi-fk1:1",
       "ts": 1717739996
     },
-    "xiaomi.waterpuri.cs1s": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:water-purifier:0000A013:xiaomi-cs1s:1:0000D05A",
-      "ts": 1762219305
-    },
     "cictju.light.mbox18": {
       "status": "debug",
       "version": 1,
@@ -196676,7 +196598,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:temperature-humidity-sensor:0000A00A:xjiang-temp:1",
-      "ts": 1718939570
+      "ts": 1775630501
     },
     "jooan.camera.548912": {
       "status": "debug",
@@ -196851,12 +196773,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xiaomi-2pro3:1:0000C810",
       "ts": 1738808563
-    },
-    "xiaomi.wifispeaker.oh21": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:speaker:0000A015:xiaomi-oh21:1",
-      "ts": 1772101595
     },
     "viomi.light.v1": {
       "status": "debug",
@@ -197751,12 +197667,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-purifier:0000A007:xiaomi-vb3:1:0000D050",
       "ts": 1721124106
-    },
-    "xiaomi.feeder.253705": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:pet-feeder:0000A06C:xiaomi-253705:1",
-      "ts": 1773670928
     },
     "yeelink.bhf_light.v20": {
       "status": "released",
@@ -199022,7 +198932,7 @@
       "status": "released",
       "version": 2,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xiaomi-w1:2:0000C808",
-      "ts": 1769480314
+      "ts": 1776410915
     },
     "adp.switch.001": {
       "status": "debug",
@@ -203558,7 +203468,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:lock:0000A038:jiayu-b2:1",
-      "ts": 1754386589
+      "ts": 1776421474
     },
     "lenkei.light.w0ra01": {
       "status": "released",
@@ -205532,7 +205442,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:thermostat:0000A031:nuanji-nj001:1",
-      "ts": 1764325892
+      "ts": 1775897306
     },
     "sfy.humidifier.test1": {
       "status": "debug",
@@ -206331,12 +206241,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:miot-mod1:1:0000D05E",
       "ts": 1724327160
-    },
-    "sfy.curtain.sct002": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:curtain:0000A00C:sfy-sct002:1:0000D031",
-      "ts": 1774404588
     },
     "mczk.camera.fdg": {
       "status": "debug",
@@ -209270,7 +209174,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:togo-t1:1:0000C818",
-      "ts": 1772425259
+      "ts": 1775916541
     },
     "line.light.frcpbd": {
       "status": "released",
@@ -210782,7 +210686,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fish-tank:0000A0A2:niteli-led1:1",
-      "ts": 1727157209
+      "ts": 1776071816
     },
     "bingda.litter_box.c3v10": {
       "status": "debug",
@@ -212348,7 +212252,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:phone:0000A05A:miot-xd9:1",
-      "ts": 1751512048
+      "ts": 1776095481
     },
     "mczk.switch.mt007": {
       "status": "debug",
@@ -213136,12 +213040,6 @@
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:dooya-m18:1:0000D031",
       "ts": 1733315744
     },
-    "xiaomi.ysj.ymmax": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:water-dispenser:0000A0A1:xiaomi-ymmax:1",
-      "ts": 1773973932
-    },
     "miot.remote.demo69": {
       "status": "debug",
       "version": 1,
@@ -213455,10 +213353,10 @@
       "ts": 1729357628
     },
     "lgb.plug.lgb002": {
-      "status": "debug",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:outlet:0000A002:lgb-lgb002:1:0000D030",
-      "ts": 1774970208
+      "ts": 1776261151
     },
     "jxwq.switch.sw": {
       "status": "debug",
@@ -214445,10 +214343,10 @@
       "ts": 1743489021
     },
     "babai.curtain.bjx1": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:babai-bjx1:1:0000D031",
-      "ts": 1775181983
+      "ts": 1776137166
     },
     "fncx.chair.test1": {
       "status": "debug",
@@ -215926,12 +215824,6 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:ctest-sl01:1:0000D010",
       "ts": 1731305168
     },
-    "xiaomi.dishwasher.qmxp3": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:dishwasher:0000A034:xiaomi-qmxp3:1",
-      "ts": 1766138633
-    },
     "axzn.valve.r3s": {
       "status": "debug",
       "version": 1,
@@ -216872,7 +216764,7 @@
       "status": "released",
       "version": 2,
       "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-jyjs20:2",
-      "ts": 1773058801
+      "ts": 1775888919
     },
     "tuyasl.camera.1": {
       "status": "debug",
@@ -217170,9 +217062,9 @@
     },
     "isa.camera.cw501": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:camera:0000A01C:isa-cw501:1:0000D070",
-      "ts": 1750216693
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:isa-cw501:2:0000D070",
+      "ts": 1776082184
     },
     "aimore.light.550655": {
       "status": "debug",
@@ -217900,12 +217792,6 @@
       "type": "urn:miot-spec-v2:device:camera:0000A01C:yeelink-video:1:0000D02E",
       "ts": 1732607224
     },
-    "xiaomi.projector.3lite": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:projector:0000A02C:xiaomi-3lite:1:0000D01C",
-      "ts": 1761219439
-    },
     "giot.curtain.jlm2": {
       "status": "debug",
       "version": 1,
@@ -218376,9 +218262,9 @@
     },
     "xiaomi.airc.ayyyyy": {
       "status": "released",
-      "version": 3,
-      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-ayyyyy:3",
-      "ts": 1769690707
+      "version": 4,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-ayyyyy:4",
+      "ts": 1776434274
     },
     "qjiang.wifispeaker.001": {
       "status": "debug",
@@ -219558,9 +219444,9 @@
     },
     "xiaomi.vacuum.ov42gl": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-ov42gl:1",
-      "ts": 1760594493
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-ov42gl:2",
+      "ts": 1775554458
     },
     "opple.light.mg3td": {
       "status": "released",
@@ -222158,7 +222044,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:thermostat:0000A031:seekco-trv04:1",
-      "ts": 1775183029
+      "ts": 1776331029
     },
     "pancy.feeder.2000": {
       "status": "debug",
@@ -222294,9 +222180,9 @@
     },
     "xiaomi.camera.pc02": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:camera:0000A01C:xiaomi-pc02:1:0000D070",
-      "ts": 1769429743
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:xiaomi-pc02:2:0000D070",
+      "ts": 1776224864
     },
     "scc.switch.bln21": {
       "status": "released",
@@ -222464,7 +222350,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:thermostat:0000A031:seekco-trv09:1",
-      "ts": 1761214792
+      "ts": 1776400170
     },
     "miot.waterheater.9527": {
       "status": "debug",
@@ -222654,9 +222540,9 @@
     },
     "xiaomi.ysj.cmzb": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:water-dispenser:0000A0A1:xiaomi-cmzb:1",
-      "ts": 1761038982
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:water-dispenser:0000A0A1:xiaomi-cmzb:2",
+      "ts": 1775554100
     },
     "symi.switch.bln31": {
       "status": "released",
@@ -224416,12 +224302,6 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:bctech-00:1:0000C818",
       "ts": 1736480413
     },
-    "xiaomi.airer.sktest": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:airer:0000A00D:xiaomi-sktest:1:0000D067",
-      "ts": 1773817455
-    },
     "dooya.curtain.dt95": {
       "status": "debug",
       "version": 1,
@@ -225963,12 +225843,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:rangefinder:0000A0BB:xiaomi-peter:1",
       "ts": 1738670631
-    },
-    "xiaomi.oven.test1": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:oven:0000A04E:xiaomi-test1:1",
-      "ts": 1775187288
     },
     "pbm.light.plst2m": {
       "status": "released",
@@ -228344,7 +228218,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:xsmart-xpst06:1:0000C818",
-      "ts": 1775023269
+      "ts": 1775635227
     },
     "lxzn.switch.001": {
       "status": "debug",
@@ -231580,12 +231454,6 @@
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:gyzn-ct07:1:0000D031",
       "ts": 1747397289
     },
-    "xiaomi.projector.rmldb": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:projector:0000A02C:xiaomi-rmldb:1:0000D01C",
-      "ts": 1770088456
-    },
     "ybsm.fan.sy35b": {
       "status": "debug",
       "version": 1,
@@ -231915,12 +231783,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:rangefinder:0000A0BB:dkai01-autox:1",
       "ts": 1741688273
-    },
-    "xulin.sensor_gas.mqws": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:gas-sensor:0000A022:xulin-mqws:1:0000D021",
-      "ts": 1742043957
     },
     "xulin.remote.001": {
       "status": "debug",
@@ -233480,7 +233342,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:leshi-cura02:1:0000D031",
-      "ts": 1773999589
+      "ts": 1775877047
     },
     "hlzm.light.heng6m": {
       "status": "released",
@@ -234382,12 +234244,6 @@
       "type": "urn:miot-spec-v2:device:projector:0000A02C:z9527-bcyun:1",
       "ts": 1757903609
     },
-    "xiaomi.controller.oh4k": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:control-panel:0000A099:xiaomi-oh4k:1",
-      "ts": 1773027878
-    },
     "zzfhzn.airrtc.wk30": {
       "status": "debug",
       "version": 1,
@@ -234566,7 +234422,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:yeelink-sw16:1:0000D010",
-      "ts": 1769737302
+      "ts": 1775876196
     },
     "stzm.light.wy0a01": {
       "status": "released",
@@ -235132,12 +234988,6 @@
       "type": "urn:miot-spec-v2:device:nas:0000A0E6:mispec-te1:1",
       "ts": 1743426641
     },
-    "xiaomi.station.rp05": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:nas:0000A0E6:xiaomi-rp05:1",
-      "ts": 1768383977
-    },
     "hzym88.mosq.pd02": {
       "status": "released",
       "version": 1,
@@ -235182,9 +235032,9 @@
     },
     "mibx5.fridge.bd43j": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:fridge:0000A00F:mibx5-bd43j:1:0000D01E",
-      "ts": 1760424570
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:fridge:0000A00F:mibx5-bd43j:2:0000D01E",
+      "ts": 1775791680
     },
     "whfang.watch.1": {
       "status": "debug",
@@ -235526,7 +235376,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:haier-bbb:1:0000D05A",
-      "ts": 1754969607
+      "ts": 1776309123
     },
     "h2t528.plug.a00122": {
       "status": "debug",
@@ -237380,7 +237230,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:oml-wyra02:1:0000C818",
-      "ts": 1773995152
+      "ts": 1776065955
     },
     "ynsur.lock.v12mp": {
       "status": "debug",
@@ -238280,7 +238130,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:thermostat:0000A031:seekco-them08:1",
-      "ts": 1764818333
+      "ts": 1775739473
     },
     "lex.router.sss05": {
       "status": "debug",
@@ -238890,9 +238740,9 @@
     },
     "xiaomi.hood.ymv11": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-ymv11:1",
-      "ts": 1756719216
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-ymv11:2",
+      "ts": 1775617113
     },
     "hbada1.light.s203u": {
       "status": "debug",
@@ -239342,7 +239192,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:leshi-wyra02:1:0000C818",
-      "ts": 1750843059
+      "ts": 1775800896
     },
     "deshi8.scales.t60010": {
       "status": "released",
@@ -239786,7 +239636,7 @@
       "status": "debug",
       "version": 1,
       "type": "urn:miot-spec-v2:device:bed:0000A06A:ykl-bed01:1:0000C841",
-      "ts": 1769498984
+      "ts": 1775894747
     },
     "binthe.curtain.bscl": {
       "status": "released",
@@ -239835,12 +239685,6 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-monitor:0000A008:miaomiaoce-hcho:1",
       "ts": 1745921308
-    },
-    "xiaomi.airc.h98h00": {
-      "status": "debug",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h98h00:1",
-      "ts": 1773900299
     },
     "njljz.switch.111": {
       "status": "debug",
@@ -240910,6 +240754,12 @@
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:jguo-jg01:1:0000D05A",
       "ts": 1750297222
     },
+    "qdhkl.gateway.b19s": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:gateway:0000A019:qdhkl-b19s:1",
+      "ts": 1776172548
+    },
     "aupu.bhf_light.a3pro2": {
       "status": "released",
       "version": 1,
@@ -241296,9 +241146,9 @@
     },
     "midjd.fridge.bf52s": {
       "status": "released",
-      "version": 2,
-      "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bf52s:2:0000D01E",
-      "ts": 1769595555
+      "version": 3,
+      "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bf52s:3:0000D01E",
+      "ts": 1776240158
     },
     "xgimi2.projector.g0056": {
       "status": "released",
@@ -243268,6 +243118,12 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-ha9h00:1",
       "ts": 1772714955
     },
+    "jstar.curtain.jcn30": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:jstar-jcn30:1:0000D031",
+      "ts": 1776389619
+    },
     "722231.plug.001": {
       "status": "released",
       "version": 1,
@@ -243365,10 +243221,16 @@
       "ts": 1764989996
     },
     "midjd4.washer.s131": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:washer:0000A01F:midjd4-s131:1",
-      "ts": 1765416745
+      "ts": 1775823479
+    },
+    "xiaomi.teabar.mtb01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:teabar:0000A0EB:xiaomi-mtb01:1",
+      "ts": 1776250948
     },
     "bshcn.coffee.705c03": {
       "status": "released",
@@ -243449,10 +243311,10 @@
       "ts": 1767950715
     },
     "cmjd.curtain.cura1": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:cmjd-cura1:1:0000D031",
-      "ts": 1774861277
+      "ts": 1776137306
     },
     "yunmi.waterheater.u79": {
       "status": "released",
@@ -243714,9 +243576,9 @@
     },
     "midjd.fridge.bs52s1": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bs52s1:1:0000D01E",
-      "ts": 1763522981
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bs52s1:2:0000D01E",
+      "ts": 1776240161
     },
     "tofan.airc.air02": {
       "status": "released",
@@ -244541,10 +244403,16 @@
       "ts": 1764734994
     },
     "xiaomi.airer.0003": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:airer:0000A00D:xiaomi-0003:1:0000D02A",
-      "ts": 1773022888
+      "ts": 1776135762
+    },
+    "xiaomi.light.bar2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:xiaomi-bar2:1:0000C802",
+      "ts": 1776051952
     },
     "jdjz.switch.jzn3": {
       "status": "released",
@@ -244763,10 +244631,10 @@
       "ts": 1761219097
     },
     "klaled.light.qlmydw": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:klaled-qlmydw:1",
-      "ts": 1774792795
+      "ts": 1775527813
     },
     "xiaomi.cooker.cmihp4": {
       "status": "released",
@@ -245284,6 +245152,12 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:scc-wy0a07:1:0000C802",
       "ts": 1762913477
     },
+    "noritz.waterheater.16d4": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:water-heater:0000A02A:noritz-16d4:1",
+      "ts": 1776330430
+    },
     "rinnai.boiler.rg68": {
       "status": "released",
       "version": 1,
@@ -245373,6 +245247,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:ksmart-sw4a01:1:0000D010",
       "ts": 1756903941
+    },
+    "awl.tow_w.awl1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:towel-rack:0000A09A:awl-awl1:1",
+      "ts": 1776243200
     },
     "shuse.flood.ss40": {
       "status": "released",
@@ -246401,10 +246281,10 @@
       "ts": 1770988130
     },
     "klms.light.wy0a02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:klms-wy0a02:1:0000C802",
-      "ts": 1774949980
+      "ts": 1776261096
     },
     "wiing.light.dmsswd": {
       "status": "released",
@@ -246863,10 +246743,10 @@
       "ts": 1761568206
     },
     "zksq.sensor_occupy.s2": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:occupancy-sensor:0000A0BF:zksq-s2:1",
-      "ts": 1774088330
+      "ts": 1776062518
     },
     "hbzd88.blanket.hddrt": {
       "status": "released",
@@ -247286,7 +247166,7 @@
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-purifier:0000A007:xiaomi-ma6:1:0000D050",
-      "ts": 1773914835
+      "ts": 1776245363
     },
     "geiger.curtain.ftzndj": {
       "status": "released",
@@ -247307,10 +247187,10 @@
       "ts": 1757073682
     },
     "mibx5.washer.x061": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx5-x061:1",
-      "ts": 1761010955
+      "ts": 1776347055
     },
     "sfl.light.wyfa01": {
       "status": "released",
@@ -247714,6 +247594,12 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:zzslc-slw12:1:0000C808",
       "ts": 1757507262
     },
+    "babai.curtain.bjg1": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:babai-bjg1:1:0000D031",
+      "ts": 1776137334
+    },
     "pak.light.ds01": {
       "status": "released",
       "version": 1,
@@ -247827,6 +247713,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:outlet:0000A002:dlx-deim01:1:0000D032",
       "ts": 1759242755
+    },
+    "linp.switch.e5dbw3": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:linp-e5dbw3:1:0000C810",
+      "ts": 1776168817
     },
     "dlx.plug.deim02": {
       "status": "released",
@@ -248076,9 +247968,9 @@
     },
     "bull.switch.gts311": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts311:1:0000C810",
-      "ts": 1763118554
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts311:2:0000C810",
+      "ts": 1776304670
     },
     "bogin8.light.wy0a01": {
       "status": "released",
@@ -248118,9 +248010,9 @@
     },
     "bull.switch.gts211": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts211:1:0000C809",
-      "ts": 1763118574
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts211:2:0000C809",
+      "ts": 1776304673
     },
     "bull.light.x19a": {
       "status": "released",
@@ -248748,9 +248640,9 @@
     },
     "bull.switch.gts111": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts111:1:0000C808",
-      "ts": 1763118533
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-gts111:2:0000C808",
+      "ts": 1776263084
     },
     "xgimi2.projector.g0074": {
       "status": "released",
@@ -249503,10 +249395,10 @@
       "ts": 1762257831
     },
     "bull.light.jld01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:bull-jld01:1:0000C802",
-      "ts": 1774920581
+      "ts": 1775830023
     },
     "xiaomi.vacuum.pv32cn": {
       "status": "released",
@@ -249726,9 +249618,9 @@
     },
     "xiaomi.derh.60l": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:dehumidifier:0000A02D:xiaomi-60l:1:0000D025",
-      "ts": 1767711029
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:dehumidifier:0000A02D:xiaomi-60l:2:0000D025",
+      "ts": 1776321569
     },
     "line.light.zndy": {
       "status": "released",
@@ -249774,15 +249666,15 @@
     },
     "bull.switch.ts211a": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts211a:1:0000C809",
-      "ts": 1765284926
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts211a:2:0000C809",
+      "ts": 1776389632
     },
     "bull.switch.ts111a": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts111a:1:0000C808",
-      "ts": 1765284899
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts111a:2:0000C808",
+      "ts": 1776389636
     },
     "yoohoo.switch.s51k": {
       "status": "released",
@@ -250330,17 +250222,17 @@
       "type": "urn:miot-spec-v2:device:clothes-dryer:0000A06D:ym001-ymhxq:1",
       "ts": 1764771356
     },
+    "cddz.etool.jhrfc": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:rangefinder:0000A0BB:cddz-jhrfc:1",
+      "ts": 1776306896
+    },
     "czqh.airer.yxtlyj": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:airer:0000A00D:czqh-yxtlyj:1:0000D02A",
       "ts": 1765284881
-    },
-    "xiaomi.ysj.zbgxj": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:water-dispenser:0000A0A1:xiaomi-zbgxj:1",
-      "ts": 1775195596
     },
     "hnlife.light.socd01": {
       "status": "released",
@@ -250401,6 +250293,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:dryer:0000A0A3:bshcn-55u00w:1",
       "ts": 1761305420
+    },
+    "jiot.light.fgh1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:jiot-fgh1:1:0000C818",
+      "ts": 1776409595
     },
     "bshcn.coffee.703c09": {
       "status": "released",
@@ -250500,9 +250398,9 @@
     },
     "bull.switch.ts311a": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts311a:1:0000C810",
-      "ts": 1765284946
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bull-ts311a:2:0000C810",
+      "ts": 1776389630
     },
     "xiaomi.hood.ymv12": {
       "status": "released",
@@ -250912,6 +250810,12 @@
       "type": "urn:miot-spec-v2:device:projector:0000A02C:jmgo-k633cn:1:0000D01C",
       "ts": 1763986585
     },
+    "telin.airrtc.tlwkq": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:thermostat:0000A031:telin-tlwkq:1",
+      "ts": 1776084871
+    },
     "zw1688.blanket.01sk": {
       "status": "released",
       "version": 1,
@@ -250935,6 +250839,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:zinguo-zc1w:1:0000C808",
       "ts": 1770199426
+    },
+    "znsn.switch.zs4w": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:znsn-zs4w:1:0000D010",
+      "ts": 1776323437
     },
     "miot.camera.erk3j": {
       "status": "preview",
@@ -251086,6 +250996,12 @@
       "type": "urn:miot-spec-v2:device:water-heater:0000A02A:yj1226-js01:1:0000D0A1",
       "ts": 1768560926
     },
+    "xiaomi.scooter.6plus": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:scooter:0000A077:xiaomi-6plus:1",
+      "ts": 1776220344
+    },
     "z9527.plug.mqdqu": {
       "status": "preview",
       "version": 1,
@@ -251213,10 +251129,10 @@
       "ts": 1762935514
     },
     "wgse.switch.sw1a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wgse-sw1a01:1:0000C808",
-      "ts": 1774927257
+      "ts": 1775702639
     },
     "fdjm99.bhf_light.fdjm03": {
       "status": "released",
@@ -251225,22 +251141,28 @@
       "ts": 1773063237
     },
     "wgse.switch.sw2a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wgse-sw2a01:1:0000C809",
-      "ts": 1774927448
+      "ts": 1775702411
     },
     "wgse.switch.sw3a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wgse-sw3a01:1:0000C810",
-      "ts": 1774927640
+      "ts": 1775702268
     },
     "wgse.switch.sw4a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wgse-sw4a01:1:0000D010",
-      "ts": 1774927955
+      "ts": 1776050679
+    },
+    "xiaomi.camera.bw701a": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:xiaomi-bw701a:1:0000D070",
+      "ts": 1776140685
     },
     "hming.light.wy0x01": {
       "status": "released",
@@ -251333,10 +251255,10 @@
       "ts": 1769395302
     },
     "kairu.blanket.nrdrt": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:electric-blanket:0000A069:kairu-nrdrt:1",
-      "ts": 1774578146
+      "ts": 1775642742
     },
     "zinguo.sensor_ht.t5": {
       "status": "released",
@@ -251367,6 +251289,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:audio-video-amplifier:0000A0D6:hope-s12:1",
       "ts": 1769434886
+    },
+    "linp.switch.e5dbw2": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:linp-e5dbw2:1:0000C809",
+      "ts": 1776168731
     },
     "jymc.light.pubm20": {
       "status": "released",
@@ -251440,6 +251368,12 @@
       "type": "urn:miot-spec-v2:device:washer:0000A01F:bshcn-4d3a10:1",
       "ts": 1764583163
     },
+    "xiaomi.cleaner.4pro": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:vacuum-cleaner:0000A06B:xiaomi-4pro:1",
+      "ts": 1776060407
+    },
     "hzsj.light.wy0a03": {
       "status": "released",
       "version": 1,
@@ -251489,22 +251423,28 @@
       "ts": 1771935010
     },
     "zlx.switch.zlxkg1": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:zlx-zlxkg1:1:0000C808",
-      "ts": 1765851483
+      "ts": 1775527068
     },
     "zlx.switch.zlxkg2": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:zlx-zlxkg2:1:0000C809",
-      "ts": 1765535578
+      "ts": 1775527051
     },
     "zlx.switch.zlxkg3": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:zlx-zlxkg3:1:0000C810",
-      "ts": 1766126251
+      "ts": 1775527040
+    },
+    "zlx.switch.zlxkg4": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:zlx-zlxkg4:1:0000C810",
+      "ts": 1775527025
     },
     "miot.light.cjde9k": {
       "status": "preview",
@@ -251752,6 +251692,12 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:traxon-oslxdd:1:0000C802",
       "ts": 1766579178
     },
+    "jcy.tow_w.sy01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:towel-rack:0000A09A:jcy-sy01:1",
+      "ts": 1776406577
+    },
     "zlx.curtain.zlxcl": {
       "status": "released",
       "version": 1,
@@ -251957,22 +251903,22 @@
       "ts": 1765459449
     },
     "jhm888.lock.dm35": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:lock:0000A038:jhm888-dm35:1",
-      "ts": 1773802932
+      "ts": 1775741748
     },
     "xiaomi.airc.arf2r2": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-arf2r2:1",
-      "ts": 1766563224
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-arf2r2:2",
+      "ts": 1776345411
     },
     "xiaomi.airc.h51h00": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h51h00:1",
-      "ts": 1769066529
+      "ts": 1776321602
     },
     "xiaomi.airc.h53h00": {
       "status": "released",
@@ -252142,6 +252088,18 @@
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:3002-yjcl1:1:0000D031",
       "ts": 1765895974
     },
+    "baiten.airc.dw": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:baiten-dw:1:0000C81A",
+      "ts": 1776263986
+    },
+    "ermi.airp.th158": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-purifier:0000A007:ermi-th158:1:0000D050",
+      "ts": 1776392610
+    },
     "bshcn.washer.u5x8hw": {
       "status": "released",
       "version": 1,
@@ -252214,6 +252172,54 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:jiadi0-gyzndd:1:0000C802",
       "ts": 1765284879
     },
+    "nvcsmt.light.bcs204": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bcs204:1:0000C802",
+      "ts": 1776332610
+    },
+    "nvcsmt.light.bcs203": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bcs203:1:0000C802",
+      "ts": 1776333231
+    },
+    "nvcsmt.light.bcs202": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bcs202:1:0000C802",
+      "ts": 1776326615
+    },
+    "nvcsmt.light.bss201": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bss201:1:0000C802",
+      "ts": 1776337002
+    },
+    "nvcsmt.light.bas206": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bas206:1:0000C802",
+      "ts": 1776425611
+    },
+    "nvcsmt.light.bas205": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-bas205:1:0000C802",
+      "ts": 1775528554
+    },
+    "nvcsmt.light.dbs202": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-dbs202:1:0000C802",
+      "ts": 1776048205
+    },
+    "nvcsmt.light.dbs203": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-dbs203:1:0000C802",
+      "ts": 1776048238
+    },
     "ptx.light.icrgbm": {
       "status": "released",
       "version": 1,
@@ -252267,6 +252273,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:xmd-wy0a06:1:0000C802",
       "ts": 1765456900
+    },
+    "zlyj88.remote.ypwx1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:remote-control:0000A021:zlyj88-ypwx1:1:0000D057",
+      "ts": 1776254992
     },
     "yhope.remote.yhwx1": {
       "status": "released",
@@ -252442,12 +252454,6 @@
       "type": "urn:miot-spec-v2:device:sofa:0000A0A8:dlsp-sf003:1",
       "ts": 1768309327
     },
-    "leso.light.wy0a03": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:leso-wy0a03:1:0000C802",
-      "ts": 1774957235
-    },
     "rusee.switch.sw4a02": {
       "status": "released",
       "version": 1,
@@ -252459,6 +252465,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:fan:0000A005:miot-1298:1",
       "ts": 1763095090
+    },
+    "xiaomi.cleaner.4max": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:vacuum-cleaner:0000A06B:xiaomi-4max:1",
+      "ts": 1776060326
     },
     "ydhome.lock.lkd15": {
       "status": "released",
@@ -252473,10 +252485,10 @@
       "ts": 1767666113
     },
     "ms2021.sensor_occupy.mg": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:occupancy-sensor:0000A0BF:ms2021-mg:1",
-      "ts": 1774942498
+      "ts": 1775527844
     },
     "lymax.light.jfzndm": {
       "status": "released",
@@ -252520,12 +252532,6 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:lzmesh-sw2b01:1:0000D045",
       "ts": 1765198095
     },
-    "xiaomi.airp.mc6": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:air-purifier:0000A007:xiaomi-mc6:1:0000D050",
-      "ts": 1773659481
-    },
     "aupu.bhf_light.gl21p": {
       "status": "released",
       "version": 1,
@@ -252568,6 +252574,12 @@
       "type": "urn:miot-spec-v2:device:fan:0000A005:szxzh-f88:1",
       "ts": 1767792407
     },
+    "mibx5.washer.f35gl": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx5-f35gl:1",
+      "ts": 1776175900
+    },
     "symi.airc.smvrf": {
       "status": "released",
       "version": 1,
@@ -252578,7 +252590,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:temperature-humidity-sensor:0000A00A:anseny-0121b:1",
-      "ts": 1774952979
+      "ts": 1776154762
     },
     "kbs001.curtain.kbsdj": {
       "status": "released",
@@ -252587,10 +252599,10 @@
       "ts": 1766761599
     },
     "xiaomi.waterheater.m10": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:water-heater:0000A02A:xiaomi-m10:1:0000D06A",
-      "ts": 1772446712
+      "ts": 1776082075
     },
     "zlyj88.curtain.ypdj2": {
       "status": "released",
@@ -252599,10 +252611,10 @@
       "ts": 1767793222
     },
     "shuse.motion.ss20": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:motion-sensor:0000A014:shuse-ss20:1:0000D013",
-      "ts": 1774955052
+      "ts": 1776062490
     },
     "sjdoor.lock.sqa2": {
       "status": "released",
@@ -252689,10 +252701,10 @@
       "ts": 1764906946
     },
     "xiaomi.curtain.003": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:xiaomi-003:1:0000D09B",
-      "ts": 1773112209
+      "ts": 1775639623
     },
     "704719.light.w00a01": {
       "status": "released",
@@ -252719,10 +252731,10 @@
       "ts": 1773667151
     },
     "midjd.fridge.bs53a": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bs53a:1:0000D01E",
-      "ts": 1772153278
+      "ts": 1776396423
     },
     "midjd.fridge.bf53s": {
       "status": "released",
@@ -252743,10 +252755,10 @@
       "ts": 1768478097
     },
     "midjd.fridge.bf53a": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bf53a:1:0000D01E",
-      "ts": 1772153353
+      "ts": 1776410861
     },
     "leishi.bhf_light.rnhyb": {
       "status": "released",
@@ -252800,13 +252812,13 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:mibx5-bd47j:1:0000D01E",
-      "ts": 1775186832
+      "ts": 1776135938
     },
     "mibx5.fridge.bd48j": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:mibx5-bd48j:1:0000D01E",
-      "ts": 1775186491
+      "ts": 1776135992
     },
     "uwize.switch.yzw09": {
       "status": "released",
@@ -252849,6 +252861,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:zemi-zmcldj:1:0000D031",
       "ts": 1770976613
+    },
+    "mibx5.washer.f54gl": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx5-f54gl:1",
+      "ts": 1776176194
     },
     "mirsz.sensor_ht.ht02": {
       "status": "released",
@@ -252976,6 +252994,12 @@
       "type": "urn:miot-spec-v2:device:massager:0000A083:xiaomi-jj02:1",
       "ts": 1774347321
     },
+    "xiaomi.magic_touch.jz02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:massager:0000A083:xiaomi-jz02:1",
+      "ts": 1776222627
+    },
     "pinhe.motor.ph01": {
       "status": "released",
       "version": 1,
@@ -253097,10 +253121,10 @@
       "ts": 1766490678
     },
     "aden.derh.derh60": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:dehumidifier:0000A02D:aden-derh60:1:0000D025",
-      "ts": 1774257473
+      "ts": 1776240164
     },
     "jmzc.light.zcl06": {
       "status": "released",
@@ -253205,10 +253229,10 @@
       "ts": 1767619432
     },
     "zsdl.lock.v38": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:lock:0000A038:zsdl-v38:1",
-      "ts": 1775205218
+      "ts": 1776391559
     },
     "xizhen.airrtc.miac02": {
       "status": "released",
@@ -253244,7 +253268,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:camera:0000A01C:xiaomi-080ao1:1:0000D070",
-      "ts": 1774492614
+      "ts": 1775555087
     },
     "xwiwn.switch.xwk001": {
       "status": "released",
@@ -253712,7 +253736,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:orrgi-wy0a02:1:0000C802",
-      "ts": 1775036298
+      "ts": 1776248301
     },
     "uwize.plug.yzs01": {
       "status": "released",
@@ -253757,10 +253781,10 @@
       "ts": 1769427126
     },
     "zhimi.toilet.pa9": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:toilet:0000A02E:zhimi-pa9:1",
-      "ts": 1775199925
+      "ts": 1776050643
     },
     "huafu.light.hftsdm": {
       "status": "released",
@@ -253775,10 +253799,10 @@
       "ts": 1773746624
     },
     "wn001.boiler.bgl": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:boiler:0000A0E8:wn001-bgl:1",
-      "ts": 1774490288
+      "ts": 1775569304
     },
     "dreame.curtain.a1pro": {
       "status": "released",
@@ -253820,7 +253844,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx5-f90:1",
-      "ts": 1773627835
+      "ts": 1776395773
     },
     "tofan.airc.air01m": {
       "status": "released",
@@ -253888,6 +253912,24 @@
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:xiaomi-lx42:1:0000D05A",
       "ts": 1772619114
     },
+    "xiaomi.magic_touch.tbs4": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:massager:0000A083:xiaomi-tbs4:1",
+      "ts": 1775619290
+    },
+    "xiaomi.magic_touch.tbs3": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:massager:0000A083:xiaomi-tbs3:1",
+      "ts": 1775620052
+    },
+    "xiaomi.magic_touch.tbs2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:massager:0000A083:xiaomi-tbs2:1",
+      "ts": 1775620218
+    },
     "honyar.curtain.cura05": {
       "status": "released",
       "version": 1,
@@ -253898,25 +253940,25 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:honyar-sw1c04:1:0000C808",
-      "ts": 1774865659
+      "ts": 1776336153
     },
     "honyar.switch.sw2c04": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:honyar-sw2c04:1:0000C809",
-      "ts": 1774865675
+      "ts": 1776336132
     },
     "honyar.switch.sw3c04": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:honyar-sw3c04:1:0000C810",
-      "ts": 1774865699
+      "ts": 1775530418
     },
     "honyar.switch.sw4c04": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:honyar-sw4c04:1:0000D010",
-      "ts": 1774865712
+      "ts": 1775530406
     },
     "scisto.curtain.ct01": {
       "status": "released",
@@ -253985,10 +254027,10 @@
       "ts": 1775222605
     },
     "lzmesh.light.wy0a03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:lzmesh-wy0a03:1:0000C802",
-      "ts": 1774958041
+      "ts": 1776345515
     },
     "hollki.light.wy0a01": {
       "status": "released",
@@ -254009,10 +254051,10 @@
       "ts": 1770031107
     },
     "bshcn.hood.l9pb9w": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:hood:0000A01B:bshcn-l9pb9w:1",
-      "ts": 1774861411
+      "ts": 1776084028
     },
     "bshcn.washer.c5a10w": {
       "status": "released",
@@ -254078,13 +254120,13 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:laptop:0000A0EF:xiaomi-n56sr:1",
-      "ts": 1774580763
+      "ts": 1776170646
     },
     "xiaomi.laptop.n57sr": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:laptop:0000A0EF:xiaomi-n57sr:1",
-      "ts": 1774508952
+      "ts": 1776170628
     },
     "midjd.fridge.bs13z": {
       "status": "released",
@@ -254098,6 +254140,18 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:ylwl-luwfgl:1:0000C802",
       "ts": 1768823988
     },
+    "bull.light.fan02": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:bull-fan02:1:0000C802",
+      "ts": 1776082486
+    },
+    "xiaomi.router.rp09": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:router:0000A036:xiaomi-rp09:1",
+      "ts": 1775527309
+    },
     "novo.curtain.kx5": {
       "status": "released",
       "version": 1,
@@ -254110,11 +254164,23 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:miot-xd50:1:0000D00D",
       "ts": 1770004211
     },
+    "signfy.bhf_light.bm0pd0": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:bath-heater:0000A028:signfy-bm0pd0:1",
+      "ts": 1776049247
+    },
     "signfy.curtain.bm0yz1": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:signfy-bm0yz1:1:0000D031",
       "ts": 1774613314
+    },
+    "gydzkj.fan.xzfsw": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:gydzkj-xzfsw:1:0000D062",
+      "ts": 1776263064
     },
     "szxzh.fan.f99": {
       "status": "released",
@@ -254141,10 +254207,10 @@
       "ts": 1772451206
     },
     "jdyw.vacuum.u400g": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:vacuum:0000A006:jdyw-u400g:1",
-      "ts": 1774923859
+      "ts": 1776433361
     },
     "hfua.light.hwfm20": {
       "status": "released",
@@ -254159,10 +254225,10 @@
       "ts": 1768823897
     },
     "guixin.switch.sw0a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:guixin-sw0a01:1:0000D00D",
-      "ts": 1774936284
+      "ts": 1776427699
     },
     "tofan.airc.dlair": {
       "status": "released",
@@ -254187,6 +254253,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:bl6969-wy0a01:1:0000C802",
       "ts": 1774443645
+    },
+    "midjd.fridge.bf08a": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fridge:0000A00F:midjd-bf08a:1:0000D01E",
+      "ts": 1776159266
     },
     "signfy.light.dm0yz1": {
       "status": "released",
@@ -254445,6 +254517,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:uwize-yzw13:1:0000D010",
       "ts": 1770172600
+    },
+    "ptx.airc.fgkt1": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:ptx-fgkt1:1:0000C81A",
+      "ts": 1776264715
     },
     "suzi.scales.sz04": {
       "status": "released",
@@ -254716,6 +254794,12 @@
       "type": "urn:miot-spec-v2:device:dryer:0000A0A3:bshcn-55u50w:1",
       "ts": 1769000052
     },
+    "xiaomi.dishwasher.18pw": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:dishwasher:0000A034:xiaomi-18pw:1",
+      "ts": 1776250876
+    },
     "bshcn.dry.755u00": {
       "status": "released",
       "version": 1,
@@ -254834,7 +254918,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:diffuser:0000A01E:als1-xk35:1",
-      "ts": 1774946338
+      "ts": 1776398121
     },
     "xiaomi.hood.ym2d": {
       "status": "released",
@@ -254972,7 +255056,7 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-purifier:0000A007:xiaomi-rma4:1:0000D050",
-      "ts": 1773143594
+      "ts": 1776067962
     },
     "szjzj.light.hsbktd": {
       "status": "released",
@@ -255010,11 +255094,17 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:xrx-xrxcgd:1:0000C802",
       "ts": 1775115132
     },
+    "scdvb.airrtc.3in1": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:thermostat:0000A031:scdvb-3in1:1:0000C822",
+      "ts": 1776082097
+    },
     "xiaomi.dental.f600": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:oral-irrigator:0000A0C7:xiaomi-f600:1",
-      "ts": 1773198818
+      "ts": 1776048314
     },
     "daowei.switch.sw2e01": {
       "status": "released",
@@ -255071,16 +255161,28 @@
       "ts": 1769690154
     },
     "chunmi.cooker.017meu": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:cooker:0000A00B:chunmi-017meu:1:0000D06B",
-      "ts": 1774853361
+      "ts": 1775569771
+    },
+    "hszn.light.wy0a01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:hszn-wy0a01:1:0000C802",
+      "ts": 1776310664
     },
     "szjzj.light.ah33e": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:szjzj-ah33e:1:0000C802",
       "ts": 1773748967
+    },
+    "xiaomi.dishwasher.18ps": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:dishwasher:0000A034:xiaomi-18ps:1",
+      "ts": 1776250935
     },
     "signfy.light.sm0yz1": {
       "status": "released",
@@ -255174,9 +255276,9 @@
     },
     "nvcsmt.light.fzj501": {
       "status": "released",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-fzj501:1:0000C802",
-      "ts": 1769084025
+      "version": 2,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-fzj501:2:0000C802",
+      "ts": 1776410306
     },
     "xiaomi.airc.hb9h00": {
       "status": "preview",
@@ -255220,6 +255322,12 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:hszna-hl001:1:0000C802",
       "ts": 1770103003
     },
+    "powtek.boiler.s2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:boiler:0000A0E8:powtek-s2:1",
+      "ts": 1776393709
+    },
     "yankon.light.cxgdd": {
       "status": "released",
       "version": 1,
@@ -255239,16 +255347,10 @@
       "ts": 1773384031
     },
     "xiaomi.vacuum.pv21cn": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-pv21cn:1",
-      "ts": 1775217010
-    },
-    "xiaomi.vacuum.pv21gl": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-pv21gl:1",
-      "ts": 1772452839
+      "ts": 1775620374
     },
     "ax01.switch.sw1d01": {
       "status": "released",
@@ -255280,17 +255382,17 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:z9527-3503:1:0000C819",
       "ts": 1767600013
     },
-    "oml.light.wy0a03": {
+    "fooc.light.wy0a01": {
       "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:fooc-wy0a01:1:0000C802",
+      "ts": 1775547371
+    },
+    "oml.light.wy0a03": {
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:oml-wy0a03:1:0000C802",
-      "ts": 1774953417
-    },
-    "oml.light.wy0a04": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:oml-wy0a04:1:0000C802",
-      "ts": 1774953667
+      "ts": 1775701683
     },
     "z9527.mop.3505": {
       "status": "preview",
@@ -255309,6 +255411,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:mopping-machine:0000A064:miot-cars12:1",
       "ts": 1767679930
+    },
+    "fbis.toilet.std02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:toilet:0000A02E:fbis-std02:1",
+      "ts": 1776151559
     },
     "z9527.light.3508": {
       "status": "preview",
@@ -255382,6 +255490,12 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-2r08r1:1",
       "ts": 1773300266
     },
+    "xiaomi.airc.2r19r1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-2r19r1:1",
+      "ts": 1775611281
+    },
     "zksq.light.rssld": {
       "status": "released",
       "version": 1,
@@ -255412,6 +255526,12 @@
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:yunmi-s92:1:0000D05A",
       "ts": 1773818636
     },
+    "linp.switch.e5dbw1": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:linp-e5dbw1:1:0000C808",
+      "ts": 1776168792
+    },
     "yunmi.waterpuri.s94": {
       "status": "released",
       "version": 1,
@@ -255435,6 +255555,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:yunmi-s95:1:0000D05A",
       "ts": 1773927450
+    },
+    "linp.switch.e5dbw4": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:linp-e5dbw4:1:0000D010",
+      "ts": 1776252783
     },
     "luoban.curtain.cura01": {
       "status": "released",
@@ -255478,6 +255604,12 @@
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:czmydz-myw4:1:0000D031",
       "ts": 1768827697
     },
+    "novo.curtain.e65": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:novo-e65:1:0000D031",
+      "ts": 1776323741
+    },
     "z9527.light.dsfd": {
       "status": "preview",
       "version": 1,
@@ -255495,6 +255627,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbqh00:1",
       "ts": 1774622996
+    },
+    "xwiwn.plug.xwp001": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:outlet:0000A002:xwiwn-xwp001:1:0000D032",
+      "ts": 1776168858
     },
     "pogor.bhf_light.k1pro2": {
       "status": "released",
@@ -255515,10 +255653,10 @@
       "ts": 1774948179
     },
     "xiaomi.hood.ym9a": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:hood:0000A01B:xiaomi-ym9a:1",
-      "ts": 1770814503
+      "ts": 1776174374
     },
     "dlx.switch.1e288": {
       "status": "released",
@@ -255551,16 +255689,16 @@
       "ts": 1769085956
     },
     "xy001.light.sytsdm": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:xy001-sytsdm:1:0000C802",
-      "ts": 1774863493
+      "ts": 1775527863
     },
     "xiaomi.tv.rpm2h1": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:television:0000A010:xiaomi-rpm2h1:1",
-      "ts": 1770773246
+      "ts": 1776341515
     },
     "honyar.switch.hyp008": {
       "status": "released",
@@ -255611,10 +255749,10 @@
       "ts": 1774402918
     },
     "uwize.light.yzl05": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:uwize-yzl05:1:0000C802",
-      "ts": 1775211393
+      "ts": 1775792290
     },
     "bshcn.dishwasher.zmx01c": {
       "status": "released",
@@ -255784,6 +255922,12 @@
       "type": "urn:miot-spec-v2:device:thermostat:0000A031:bshcn-120109:1",
       "ts": 1770791268
     },
+    "dooya.curtain.r5p": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:dooya-r5p:1:0000D031",
+      "ts": 1776130093
+    },
     "bshcn.washer.2j5080": {
       "status": "released",
       "version": 1,
@@ -255863,10 +256007,10 @@
       "ts": 1768535540
     },
     "bsr.light.bsrtsd": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:bsr-bsrtsd:1:0000C802",
-      "ts": 1774872248
+      "ts": 1775564025
     },
     "miot.enstor.9io0u": {
       "status": "preview",
@@ -255874,11 +256018,29 @@
       "type": "urn:miot-spec-v2:device:electric-power:0000A0BA:miot-9io0u:1",
       "ts": 1768291013
     },
+    "jdjz.airp.v1": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-purifier:0000A007:jdjz-v1:1:0000D050",
+      "ts": 1776263168
+    },
+    "jdjz.fan.2072fc": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:jdjz-2072fc:1:0000D062",
+      "ts": 1776413965
+    },
     "zdeer.ajh.4th12": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:moxibustion:0000A08B:zdeer-4th12:1",
       "ts": 1774874573
+    },
+    "mibx2.washer.t20": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx2-t20:1",
+      "ts": 1775736711
     },
     "z9527.car.qczl9o": {
       "status": "preview",
@@ -255899,10 +256061,10 @@
       "ts": 1769686094
     },
     "uwize.light.yzl06": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:uwize-yzl06:1:0000C802",
-      "ts": 1775211345
+      "ts": 1775791976
     },
     "vidon.avamp.wd2": {
       "status": "released",
@@ -255945,6 +256107,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:dlx-3d288:1:0000C810",
       "ts": 1769433558
+    },
+    "sansi.light.wyra01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:sansi-wyra01:1:0000C818",
+      "ts": 1776497022
     },
     "yeelink.light.lamp43": {
       "status": "released",
@@ -256084,6 +256252,12 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:xhuan-1prz02:1:0000C808",
       "ts": 1773232748
     },
+    "xiaomi.fryer.maf16j": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-fryer:0000A0A4:xiaomi-maf16j:1:0000D043",
+      "ts": 1776156852
+    },
     "gczm.light.wy0a01": {
       "status": "released",
       "version": 1,
@@ -256103,10 +256277,10 @@
       "ts": 1774610986
     },
     "qtzm.light.qtcxd": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:qtzm-qtcxd:1:0000C802",
-      "ts": 1774960664
+      "ts": 1775564878
     },
     "skr003.curtain.lsm3": {
       "status": "released",
@@ -256145,22 +256319,22 @@
       "ts": 1774407727
     },
     "taili.switch.px01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:taili-px01:1:0000C808",
-      "ts": 1774798827
+      "ts": 1775563712
     },
     "taili.switch.px02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:taili-px02:1:0000D045",
-      "ts": 1774798892
+      "ts": 1775563661
     },
     "taili.switch.px03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:taili-px03:1:0000D042",
-      "ts": 1774798950
+      "ts": 1775563909
     },
     "wole.scales.mjh04": {
       "status": "released",
@@ -256187,16 +256361,34 @@
       "ts": 1769078400
     },
     "xiaomi.tv.m232h1": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:television:0000A010:xiaomi-m232h1:1",
-      "ts": 1770773297
+      "ts": 1776342509
     },
     "als1.fan.y15pm": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fan:0000A005:als1-y15pm:1",
       "ts": 1769780406
+    },
+    "login.light.wy0a01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:login-wy0a01:1:0000C802",
+      "ts": 1776395127
+    },
+    "xwiwn.light.xwl001": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:xwiwn-xwl001:1:0000C802",
+      "ts": 1776046160
+    },
+    "bull.light.fan04": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:bull-fan04:1:0000C801",
+      "ts": 1776161025
     },
     "cddz.remote.cdwx8": {
       "status": "released",
@@ -256217,16 +256409,22 @@
       "ts": 1774402929
     },
     "jjz.light.wy0a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:jjz-wy0a01:1:0000C802",
-      "ts": 1774955531
+      "ts": 1775701273
     },
     "uwize.switch.yzw15": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:uwize-yzw15:1:0000D010",
       "ts": 1770208735
+    },
+    "xiaomi.pre_cooker.eh4": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:pressure-cooker:0000A04B:xiaomi-eh4:1",
+      "ts": 1775702065
     },
     "lingte.motor.ltg012": {
       "status": "released",
@@ -256239,6 +256437,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:oml-w00a02:1:0000C802",
       "ts": 1775114294
+    },
+    "jdjz.magic_touch.v1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:massager:0000A083:jdjz-v1:1",
+      "ts": 1776151235
     },
     "zxd123.plug.jdls1": {
       "status": "released",
@@ -256253,10 +256457,10 @@
       "ts": 1773837076
     },
     "ydy.light.wy0a01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:ydy-wy0a01:1:0000C802",
-      "ts": 1774861574
+      "ts": 1775701419
     },
     "zxd123.acpartner.ym01": {
       "status": "released",
@@ -256264,11 +256468,11 @@
       "type": "urn:miot-spec-v2:device:air-condition-outlet:0000A045:zxd123-ym01:1:0000D01F",
       "ts": 1774495249
     },
-    "ydy.light.wy0a02": {
-      "status": "preview",
+    "jygzm.light.wy0a01": {
+      "status": "released",
       "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:ydy-wy0a02:1:0000C802",
-      "ts": 1774835983
+      "type": "urn:miot-spec-v2:device:light:0000A001:jygzm-wy0a01:1:0000C802",
+      "ts": 1776062368
     },
     "qdhkl.airc.b19cm": {
       "status": "released",
@@ -256306,6 +256510,12 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbih00:1",
       "ts": 1774622473
     },
+    "bull.curtain.cl01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:bull-cl01:1:0000D031",
+      "ts": 1776391614
+    },
     "jguo.ysj.ys803": {
       "status": "preview",
       "version": 1,
@@ -256324,11 +256534,17 @@
       "type": "urn:miot-spec-v2:device:water-purifier:0000A013:bshcn-sb0c5c:1:0000D05A",
       "ts": 1770015020
     },
-    "longs.light.lssd": {
+    "longs.light.lstd": {
       "status": "preview",
       "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:longs-lstd:1:0000C802",
+      "ts": 1776246563
+    },
+    "longs.light.lssd": {
+      "status": "released",
+      "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:longs-lssd:1:0000C802",
-      "ts": 1774955513
+      "ts": 1775702620
     },
     "miot.light.dxi": {
       "status": "preview",
@@ -256348,6 +256564,12 @@
       "type": "urn:miot-spec-v2:device:light:0000A001:miot-3502:1:0000C819",
       "ts": 1770194610
     },
+    "zhitai.curtain.xgp": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:zhitai-xgp:1:0000D031",
+      "ts": 1776302080
+    },
     "mkit.light.mkwldd": {
       "status": "released",
       "version": 1,
@@ -256355,10 +256577,10 @@
       "ts": 1772195813
     },
     "binai.light.bncxdm": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:binai-bncxdm:1:0000C802",
-      "ts": 1775025874
+      "ts": 1775564812
     },
     "njcuk.fitting.1204e": {
       "status": "released",
@@ -256384,17 +256606,11 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:50blue-zddtdq:1:0000D00D",
       "ts": 1774531529
     },
-    "gsd.light.wy0a08": {
+    "xiaomi.pre_cooker.eh3": {
       "status": "preview",
       "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:gsd-wy0a08:1:0000C802",
-      "ts": 1774945187
-    },
-    "gsd.light.wy0a09": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:gsd-wy0a09:1:0000C802",
-      "ts": 1774949852
+      "type": "urn:miot-spec-v2:device:pressure-cooker:0000A04B:xiaomi-eh3:1",
+      "ts": 1775704867
     },
     "zw1688.fan.f80": {
       "status": "released",
@@ -256415,10 +256631,10 @@
       "ts": 1774968523
     },
     "zxlink.switch.zxltdq": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:zxlink-zxltdq:1:0000D00D",
-      "ts": 1774955213
+      "ts": 1775527870
     },
     "xiaomi.airc.hboh00": {
       "status": "preview",
@@ -256449,6 +256665,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbjh00:1",
       "ts": 1774005118
+    },
+    "yunmi.waterpuri.s96": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:water-purifier:0000A013:yunmi-s96:1:0000D05A",
+      "ts": 1776339740
     },
     "xiaomi.airc.hbmh00": {
       "status": "preview",
@@ -256493,28 +256715,28 @@
       "ts": 1770988197
     },
     "cokit.mosq.q5p": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:cokit-q5p:1",
-      "ts": 1774834321
+      "ts": 1775640472
     },
     "cokit.mosq.q4p": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:cokit-q4p:1",
-      "ts": 1774834333
+      "ts": 1775640357
     },
     "xiaomi.vacuum.pv11gl": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-pv11gl:1",
-      "ts": 1772274468
+      "ts": 1776253364
     },
     "xgimi2.projector.g0100": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:projector:0000A02C:xgimi2-g0100:1:0000D01C",
-      "ts": 1774943892
+      "ts": 1776149602
     },
     "oml.light.w00a03": {
       "status": "released",
@@ -256527,6 +256749,12 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:car:0000A074:z9527-2236:1",
       "ts": 1770105239
+    },
+    "mibx2.washer.t24": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx2-t24:1",
+      "ts": 1776414075
     },
     "z9527.scales.1356": {
       "status": "released",
@@ -256559,10 +256787,22 @@
       "ts": 1770347677
     },
     "xiaomi.airc.h68h00": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h68h00:1",
-      "ts": 1774438991
+      "ts": 1776321625
+    },
+    "xiaomi.airc.hbwh00": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbwh00:1",
+      "ts": 1775562973
+    },
+    "xiaomi.airc.hbxh00": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbxh00:1",
+      "ts": 1775561437
     },
     "xiaomi.airc.f49h00": {
       "status": "released",
@@ -256636,6 +256876,18 @@
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:zjjc-ct01:1:0000D031",
       "ts": 1774013391
     },
+    "xiaomi.airc.hbrh00": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbrh00:1",
+      "ts": 1776424158
+    },
+    "xiaomi.airc.hbsh00": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbsh00:1",
+      "ts": 1776424912
+    },
     "z9527.phone.251811": {
       "status": "preview",
       "version": 1,
@@ -256655,10 +256907,10 @@
       "ts": 1773217438
     },
     "linp.curtain.t2db": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:linp-t2db:1:0000D031",
-      "ts": 1774689873
+      "ts": 1776133433
     },
     "xiaomi.airer.2prog": {
       "status": "preview",
@@ -256685,16 +256937,16 @@
       "ts": 1775210689
     },
     "xiaomi.airc.h65h00": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h65h00:1",
-      "ts": 1774363128
+      "ts": 1776047113
     },
     "xiaomi.airc.h65ysj": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h65ysj:1",
-      "ts": 1774363596
+      "ts": 1776082160
     },
     "miot.airc.airv1": {
       "status": "released",
@@ -256712,13 +256964,19 @@
       "status": "released",
       "version": 2,
       "type": "urn:miot-spec-v2:device:lock:0000A038:miot-cck1:2",
-      "ts": 1770712635
+      "ts": 1775529198
     },
     "miot.lock.cck2": {
       "status": "released",
       "version": 2,
       "type": "urn:miot-spec-v2:device:lock:0000A038:miot-cck2:2",
       "ts": 1770795697
+    },
+    "gyzm.light.gycxdm": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:gyzm-gycxdm:1:0000C802",
+      "ts": 1776329375
     },
     "xiaomi.airc.hbhysj": {
       "status": "preview",
@@ -256763,10 +257021,10 @@
       "ts": 1772001923
     },
     "yh8888.lock.sx10m": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:lock:0000A038:yh8888-sx10m:1",
-      "ts": 1774592629
+      "ts": 1775547718
     },
     "miot.airc.dfkc": {
       "status": "released",
@@ -256774,11 +257032,41 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:miot-dfkc:1",
       "ts": 1772011254
     },
-    "ym001.mosq.zndwp": {
+    "zhj.switch.sw1d02": {
       "status": "preview",
       "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:zhj-sw1d02:1:0000C808",
+      "ts": 1776225327
+    },
+    "zhj.switch.sw2d02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:zhj-sw2d02:1:0000C809",
+      "ts": 1776225308
+    },
+    "zhj.switch.sw3d02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:zhj-sw3d02:1:0000C810",
+      "ts": 1776225284
+    },
+    "ym001.mosq.zndwp": {
+      "status": "released",
+      "version": 1,
       "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:ym001-zndwp:1",
-      "ts": 1774602859
+      "ts": 1775642714
+    },
+    "xiaomi.airc.arf2kk": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-arf2kk:1",
+      "ts": 1776345393
+    },
+    "jdjz.waterpuri.tjlr01": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:water-purifier:0000A013:jdjz-tjlr01:1:0000D05A",
+      "ts": 1776331830
     },
     "miot.scales.fz222": {
       "status": "preview",
@@ -256786,11 +257074,23 @@
       "type": "urn:miot-spec-v2:device:scale:0000A07D:miot-fz222:1",
       "ts": 1772178682
     },
-    "oml.light.wyra03": {
+    "xiaomi.airc.rrnh00": {
       "status": "preview",
       "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-rrnh00:1",
+      "ts": 1776432414
+    },
+    "oml.light.wyra03": {
+      "status": "released",
+      "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:oml-wyra03:1:0000C818",
-      "ts": 1773036565
+      "ts": 1776062547
+    },
+    "xiaomi.camera.082ae2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:xiaomi-082ae2:1:0000D070",
+      "ts": 1776342148
     },
     "xiaomi.airc.h69h00": {
       "status": "preview",
@@ -256798,11 +257098,17 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h69h00:1",
       "ts": 1774275129
     },
-    "xiaomi.airc.h67h00": {
+    "jipin.fan.f008": {
       "status": "preview",
       "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:jipin-f008:1:0000D062",
+      "ts": 1776418953
+    },
+    "xiaomi.airc.h67h00": {
+      "status": "released",
+      "version": 1,
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-h67h00:1",
-      "ts": 1774424986
+      "ts": 1776321574
     },
     "miot.plug.2016": {
       "status": "preview",
@@ -256810,11 +257116,17 @@
       "type": "urn:miot-spec-v2:device:outlet:0000A002:miot-2016:1:0000D03F",
       "ts": 1772110801
     },
-    "klaled.light.ql650w": {
+    "nwt.airp.lusair": {
       "status": "preview",
       "version": 1,
+      "type": "urn:miot-spec-v2:device:air-purifier:0000A007:nwt-lusair:1:0000D050",
+      "ts": 1776395700
+    },
+    "klaled.light.ql650w": {
+      "status": "released",
+      "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:klaled-ql650w:1:0000C802",
-      "ts": 1774792765
+      "ts": 1775527751
     },
     "tafiq.fan.c1": {
       "status": "released",
@@ -256853,16 +257165,22 @@
       "ts": 1774961683
     },
     "bshcn.oven.bdc711": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:oven:0000A04E:bshcn-bdc711:1",
-      "ts": 1774926164
+      "ts": 1775544653
     },
     "xwiwn.curtain.xwc001": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:xwiwn-xwc001:1:0000D031",
-      "ts": 1775111444
+      "ts": 1776137149
+    },
+    "xiaomi.airc.ar09r1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-ar09r1:1",
+      "ts": 1776149784
     },
     "xiaomi.airc.hboysj": {
       "status": "preview",
@@ -256894,12 +257212,6 @@
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-hva56c:1",
       "ts": 1775014625
     },
-    "aiwk.light.wy0a01": {
-      "status": "preview",
-      "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:aiwk-wy0a01:1:0000C802",
-      "ts": 1774957109
-    },
     "bshcn.fridge.8aa26c": {
       "status": "released",
       "version": 1,
@@ -256913,46 +257225,46 @@
       "ts": 1775014638
     },
     "bshcn.fridge.bva58c": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-bva58c:1",
-      "ts": 1774941602
+      "ts": 1775544663
     },
     "bshcn.fridge.bva63c": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-bva63c:1",
-      "ts": 1774941674
+      "ts": 1775544666
     },
     "bshcn.fridge.bva56c": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-bva56c:1",
-      "ts": 1774941717
+      "ts": 1775544668
     },
     "bshcn.fridge.bva61c": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-bva61c:1",
-      "ts": 1774941851
+      "ts": 1775544670
     },
     "bshcn.fridge.9va26c": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fridge:0000A00F:bshcn-9va26c:1",
-      "ts": 1774941883
+      "ts": 1775544673
     },
-    "zhj.light.rgbcwz": {
+    "dooya.curtain.k10x": {
       "status": "preview",
       "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:zhj-rgbcwz:1:0000C818",
-      "ts": 1774836006
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:dooya-k10x:1:0000D031",
+      "ts": 1776137330
     },
     "bjkcz.curtain.v2": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:curtain:0000A00C:bjkcz-v2:1:0000D031",
-      "ts": 1774493974
+      "ts": 1775622441
     },
     "miot.airc.h50h01": {
       "status": "released",
@@ -256967,10 +257279,10 @@
       "ts": 1774872978
     },
     "bairen.scales.hd01b": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:scale:0000A07D:bairen-hd01b:1",
-      "ts": 1774833808
+      "ts": 1775642729
     },
     "bshcn.dishwasher.hb03mc": {
       "status": "released",
@@ -257003,22 +257315,22 @@
       "ts": 1775014653
     },
     "bymiot.switch.px03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-px03:1:0000D042",
-      "ts": 1774958710
+      "ts": 1775564874
     },
     "bymiot.switch.px01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-px01:1:0000C808",
-      "ts": 1774958455
+      "ts": 1775564941
     },
     "bymiot.switch.px02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-px02:1:0000D045",
-      "ts": 1774958589
+      "ts": 1775564917
     },
     "miot.airc.dpj2": {
       "status": "preview",
@@ -257033,10 +257345,10 @@
       "ts": 1774944465
     },
     "sfy.mattress.m004": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:mattress:0000A088:sfy-m004:1",
-      "ts": 1774574400
+      "ts": 1775632401
     },
     "tafiq.fan.s6pro": {
       "status": "released",
@@ -257051,16 +257363,34 @@
       "ts": 1772702287
     },
     "hsgs.scales.k01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:scale:0000A07D:hsgs-k01:1",
-      "ts": 1774488690
+      "ts": 1775642702
     },
     "hsgs.scales.k02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:scale:0000A07D:hsgs-k02:1",
-      "ts": 1774941672
+      "ts": 1775642756
+    },
+    "zbmesh.light.zbtsdm": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:zbmesh-zbtsdm:1:0000C802",
+      "ts": 1776425155
+    },
+    "zbmesh.light.zbcxdm": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:zbmesh-zbcxdm:1:0000C802",
+      "ts": 1776245422
+    },
+    "ylwl.light.luwgl2": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:ylwl-luwgl2:1:0000C802",
+      "ts": 1776062407
     },
     "bshcn.oven.b93d8w": {
       "status": "released",
@@ -257086,17 +257416,35 @@
       "type": "urn:miot-spec-v2:device:switch:0000A003:zbmesh-zbtdq:1:0000D00D",
       "ts": 1775024435
     },
+    "kaenou.fan.fs05": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:kaenou-fs05:1",
+      "ts": 1776338192
+    },
+    "xiaomi.airc.ar08r1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-ar08r1:1",
+      "ts": 1776149725
+    },
+    "xiaomi.cooker.cmih4": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:cooker:0000A00B:xiaomi-cmih4:1:0000D06B",
+      "ts": 1775700224
+    },
     "als1.fan.j90sl": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:fan:0000A005:als1-j90sl:1",
       "ts": 1774961868
     },
-    "jn0203.light.wy0a02": {
+    "shuse.remote.yk20": {
       "status": "preview",
       "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:jn0203-wy0a02:1:0000C802",
-      "ts": 1774937220
+      "type": "urn:miot-spec-v2:device:remote-control:0000A021:shuse-yk20:1:0000D051",
+      "ts": 1776417458
     },
     "narwa.vacuum.j65": {
       "status": "released",
@@ -257104,17 +257452,41 @@
       "type": "urn:miot-spec-v2:device:vacuum:0000A006:narwa-j65:1",
       "ts": 1773734587
     },
-    "wgse.light.wy0a01": {
+    "raex.curtain.v2": {
       "status": "preview",
       "version": 1,
-      "type": "urn:miot-spec-v2:device:light:0000A001:wgse-wy0a01:1:0000C802",
-      "ts": 1774952598
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:raex-v2:1:0000D031",
+      "ts": 1776244306
+    },
+    "ptx.curtain.f1pro": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:ptx-f1pro:1:0000D031",
+      "ts": 1776308958
+    },
+    "nvcsmt.light.ffs202": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:nvcsmt-ffs202:1:0000C81D",
+      "ts": 1776233567
     },
     "fenjun.mosq.m1pro": {
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:fenjun-m1pro:1",
-      "ts": 1775196041
+      "ts": 1775809560
+    },
+    "hcsp.fan.fsns1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:hcsp-fsns1:1",
+      "ts": 1776138682
+    },
+    "hcsp.fan.fsns3": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:hcsp-fsns3:1",
+      "ts": 1776410605
     },
     "sln88.light.wy0a02": {
       "status": "released",
@@ -257127,6 +257499,18 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:car:0000A074:z9527-123s:1",
       "ts": 1773297888
+    },
+    "ym001.mosq.dwpy1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:ym001-dwpy1:1",
+      "ts": 1776416397
+    },
+    "ym001.mosq.dwpy2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:mosquito-dispeller:0000A065:ym001-dwpy2:1",
+      "ts": 1776066957
     },
     "z9527.car.dd2": {
       "status": "preview",
@@ -257159,10 +257543,10 @@
       "ts": 1773306614
     },
     "xhuan.switch.4prz03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xhuan-4prz03:1:0000D010",
-      "ts": 1775182095
+      "ts": 1775791729
     },
     "kmt.switch.m4px01": {
       "status": "released",
@@ -257183,34 +257567,34 @@
       "ts": 1775131792
     },
     "xhuan.switch.3prz03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xhuan-3prz03:1:0000C810",
-      "ts": 1775182161
+      "ts": 1775791701
     },
     "point.switch.mpx01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:point-mpx01:1:0000C808",
-      "ts": 1774956540
+      "ts": 1776047938
     },
     "point.switch.mpx02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:point-mpx02:1:0000D045",
-      "ts": 1775007240
+      "ts": 1776047902
     },
     "point.switch.mpx03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:point-mpx03:1:0000D042",
-      "ts": 1775007275
+      "ts": 1776047875
     },
     "xhuan.switch.2prz03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xhuan-2prz03:1:0000C809",
-      "ts": 1775194313
+      "ts": 1775791648
     },
     "miot.light.y2o0": {
       "status": "preview",
@@ -257219,10 +257603,16 @@
       "ts": 1773656972
     },
     "xhuan.switch.1prz03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:xhuan-1prz03:1:0000C808",
-      "ts": 1775194470
+      "ts": 1775791673
+    },
+    "shuse.remote.v6swx3": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:remote-control:0000A021:shuse-v6swx3:1:0000D057",
+      "ts": 1776168648
     },
     "shuse.remote.v6swx1": {
       "status": "released",
@@ -257231,10 +257621,10 @@
       "ts": 1775186579
     },
     "feid.switch.fdw013": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:feid-fdw013:1:0000D010",
-      "ts": 1775181794
+      "ts": 1775791799
     },
     "feid.switch.fdw012": {
       "status": "released",
@@ -257273,28 +257663,34 @@
       "ts": 1773654300
     },
     "wiser.switch.hsk005": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wiser-hsk005:1:0000C808",
-      "ts": 1775225452
+      "ts": 1775790969
     },
     "wiser.switch.hsk006": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wiser-hsk006:1:0000C809",
-      "ts": 1775225432
+      "ts": 1775791005
     },
     "wiser.switch.hsk007": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wiser-hsk007:1:0000C810",
-      "ts": 1775225398
+      "ts": 1775791274
     },
     "wiser.switch.hsk008": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:wiser-hsk008:1:0000D010",
-      "ts": 1775225310
+      "ts": 1775792324
+    },
+    "gl2023.fan.6d": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:gl2023-6d:1:0000D062",
+      "ts": 1776238504
     },
     "als1.fan.j15pm": {
       "status": "released",
@@ -257357,40 +257753,40 @@
       "ts": 1773995251
     },
     "kalami.switch.m4px01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m4px01:1:0000C808",
-      "ts": 1774678244
+      "ts": 1775564132
     },
     "kalami.switch.m4px02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m4px02:1:0000D045",
-      "ts": 1774678431
+      "ts": 1775564105
     },
     "kalami.switch.m4px03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m4px03:1:0000D042",
-      "ts": 1774678595
+      "ts": 1775564078
     },
     "kalami.switch.m5px01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m5px01:1:0000C808",
-      "ts": 1774678748
+      "ts": 1775564021
     },
     "kalami.switch.m5px02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m5px02:1:0000D045",
-      "ts": 1774678886
+      "ts": 1775563951
     },
     "kalami.switch.m5px03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:kalami-m5px03:1:0000D042",
-      "ts": 1774679043
+      "ts": 1775563777
     },
     "ctest.light.dhj3": {
       "status": "preview",
@@ -257405,28 +257801,28 @@
       "ts": 1774427862
     },
     "y13t4y.light.wy0a02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:y13t4y-wy0a02:1:0000C802",
-      "ts": 1775177816
+      "ts": 1776167406
     },
     "oml.switch.sxpx01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:oml-sxpx01:1:0000C808",
-      "ts": 1774939136
+      "ts": 1776046834
     },
     "oml.switch.sxpx02": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:oml-sxpx02:1:0000D045",
-      "ts": 1774938701
+      "ts": 1776046873
     },
     "oml.switch.sxpx03": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:switch:0000A003:oml-sxpx03:1:0000D042",
-      "ts": 1774939108
+      "ts": 1776046821
     },
     "als1.fan.j15sl": {
       "status": "released",
@@ -257435,10 +257831,10 @@
       "ts": 1775188487
     },
     "mibx2.washer.zt01": {
-      "status": "preview",
+      "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:washer:0000A01F:mibx2-zt01:1",
-      "ts": 1775044809
+      "ts": 1776216562
     },
     "z9527.camera.971605": {
       "status": "preview",
@@ -257446,17 +257842,65 @@
       "type": "urn:miot-spec-v2:device:camera:0000A01C:z9527-971605:1:0000D070",
       "ts": 1774081598
     },
+    "shuse.remote.v6wx2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:remote-control:0000A021:shuse-v6wx2:1:0000D057",
+      "ts": 1776231874
+    },
+    "yakino.curtain.ct02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:yakino-ct02:1:0000D031",
+      "ts": 1776313816
+    },
     "miot.phone.wgqy": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:phone:0000A05A:miot-wgqy:1",
       "ts": 1774253257
     },
+    "hr2025.curtain.hr02": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:curtain:0000A00C:hr2025-hr02:1:0000D031",
+      "ts": 1776047995
+    },
     "xiaomi.vacuum.ov81cn": {
       "status": "released",
       "version": 1,
       "type": "urn:miot-spec-v2:device:vacuum:0000A006:xiaomi-ov81cn:1",
       "ts": 1775186586
+    },
+    "xiaomi.airc.hbsysj": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbsysj:1",
+      "ts": 1776176598
+    },
+    "xiaomi.airc.hbxysj": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:xiaomi-hbxysj:1",
+      "ts": 1776177421
+    },
+    "seity.light.wy0a05": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:seity-wy0a05:1:0000C802",
+      "ts": 1776062441
+    },
+    "koxi68.fan.ds301": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:koxi68-ds301:1",
+      "ts": 1776318847
+    },
+    "suzi.scales.a181": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:scale:0000A07D:suzi-a181:1",
+      "ts": 1776137508
     },
     "ctest.light.ces": {
       "status": "preview",
@@ -257469,6 +257913,42 @@
       "version": 1,
       "type": "urn:miot-spec-v2:device:fan:0000A005:als1-j5yyz:1",
       "ts": 1775454809
+    },
+    "bymiot.switch.1kwls6": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-1kwls6:1:0000C808",
+      "ts": 1776243957
+    },
+    "bymiot.switch.2kwls6": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-2kwls6:1:0000C809",
+      "ts": 1776243828
+    },
+    "bymiot.switch.3kwls6": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-3kwls6:1:0000C810",
+      "ts": 1776414085
+    },
+    "bymiot.switch.4kwls6": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-4kwls6:1:0000D010",
+      "ts": 1776413489
+    },
+    "bymiot.switch.2kwls5": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-2kwls5:1:0000C809",
+      "ts": 1776402933
+    },
+    "bymiot.switch.1kwls5": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:switch:0000A003:bymiot-1kwls5:1:0000C808",
+      "ts": 1776402864
     },
     "z9527.car.qcfh": {
       "status": "released",
@@ -257488,6 +257968,12 @@
       "type": "urn:miot-spec-v2:device:air-conditioner:0000A004:miot-ygjk9i:1:0000D09F",
       "ts": 1775038505
     },
+    "als1.fan.j5sl": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:fan:0000A005:als1-j5sl:1",
+      "ts": 1776218769
+    },
     "miot.airc.kiop": {
       "status": "preview",
       "version": 1,
@@ -257498,7 +257984,43 @@
       "status": "preview",
       "version": 1,
       "type": "urn:miot-spec-v2:device:light:0000A001:miot-dfgmd:1:0000C819",
-      "ts": 1775126500
+      "ts": 1775732999
+    },
+    "suzi.scales.s400": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:scale:0000A07D:suzi-s400:1",
+      "ts": 1776305672
+    },
+    "tewte.light.xtdcd2": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:tewte-xtdcd2:1:0000C818",
+      "ts": 1776219583
+    },
+    "miot.light.dfhi3": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:miot-dfhi3:1:0000C819",
+      "ts": 1776414594
+    },
+    "miot.light.dgj1": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:light:0000A001:miot-dgj1:1:0000C819",
+      "ts": 1776413043
+    },
+    "miot.camera.290": {
+      "status": "released",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:miot-290:1:0000D070",
+      "ts": 1776414588
+    },
+    "miot.camera.100": {
+      "status": "preview",
+      "version": 1,
+      "type": "urn:miot-spec-v2:device:camera:0000A01C:miot-100:1:0000D070",
+      "ts": 1776412973
     },
     "aden.aircondition.a1": {
       "status": "released",
